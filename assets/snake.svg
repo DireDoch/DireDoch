@@ -83,199 +83,200 @@
 @keyframes cnt76{0%,27.8679%{opacity:0}27.8689%{opacity:1}28.1411%{opacity:1}28.1421%,100%{opacity:0}}.cnt76{animation:cnt76 14.640s steps(1) 0s infinite;}
 @keyframes cnt77{0%,28.1411%{opacity:0}28.1421%{opacity:1}28.4143%{opacity:1}28.4153%,100%{opacity:0}}.cnt77{animation:cnt77 14.640s steps(1) 0s infinite;}
 @keyframes cnt78{0%,28.4143%{opacity:0}28.4153%{opacity:1}28.9607%{opacity:1}28.9617%,100%{opacity:0}}.cnt78{animation:cnt78 14.640s steps(1) 0s infinite;}
-@keyframes cnt79{0%,28.9607%{opacity:0}28.9617%{opacity:1}29.5072%{opacity:1}29.5082%,100%{opacity:0}}.cnt79{animation:cnt79 14.640s steps(1) 0s infinite;}
-@keyframes cnt80{0%,29.5072%{opacity:0}29.5082%{opacity:1}29.7804%{opacity:1}29.7814%,100%{opacity:0}}.cnt80{animation:cnt80 14.640s steps(1) 0s infinite;}
-@keyframes cnt81{0%,29.7804%{opacity:0}29.7814%{opacity:1}30.3269%{opacity:1}30.3279%,100%{opacity:0}}.cnt81{animation:cnt81 14.640s steps(1) 0s infinite;}
-@keyframes cnt82{0%,30.3269%{opacity:0}30.3279%{opacity:1}30.6001%{opacity:1}30.6011%,100%{opacity:0}}.cnt82{animation:cnt82 14.640s steps(1) 0s infinite;}
-@keyframes cnt83{0%,30.6001%{opacity:0}30.6011%{opacity:1}30.8733%{opacity:1}30.8743%,100%{opacity:0}}.cnt83{animation:cnt83 14.640s steps(1) 0s infinite;}
-@keyframes cnt84{0%,30.8733%{opacity:0}30.8743%{opacity:1}31.1465%{opacity:1}31.1475%,100%{opacity:0}}.cnt84{animation:cnt84 14.640s steps(1) 0s infinite;}
-@keyframes cnt85{0%,31.1465%{opacity:0}31.1475%{opacity:1}31.4198%{opacity:1}31.4208%,100%{opacity:0}}.cnt85{animation:cnt85 14.640s steps(1) 0s infinite;}
-@keyframes cnt86{0%,31.4198%{opacity:0}31.4208%{opacity:1}31.6930%{opacity:1}31.6940%,100%{opacity:0}}.cnt86{animation:cnt86 14.640s steps(1) 0s infinite;}
-@keyframes cnt87{0%,31.6930%{opacity:0}31.6940%{opacity:1}31.9662%{opacity:1}31.9672%,100%{opacity:0}}.cnt87{animation:cnt87 14.640s steps(1) 0s infinite;}
-@keyframes cnt88{0%,31.9662%{opacity:0}31.9672%{opacity:1}32.2394%{opacity:1}32.2404%,100%{opacity:0}}.cnt88{animation:cnt88 14.640s steps(1) 0s infinite;}
-@keyframes cnt89{0%,32.2394%{opacity:0}32.2404%{opacity:1}32.5127%{opacity:1}32.5137%,100%{opacity:0}}.cnt89{animation:cnt89 14.640s steps(1) 0s infinite;}
-@keyframes cnt90{0%,32.5127%{opacity:0}32.5137%{opacity:1}32.7859%{opacity:1}32.7869%,100%{opacity:0}}.cnt90{animation:cnt90 14.640s steps(1) 0s infinite;}
-@keyframes cnt91{0%,32.7859%{opacity:0}32.7869%{opacity:1}33.0591%{opacity:1}33.0601%,100%{opacity:0}}.cnt91{animation:cnt91 14.640s steps(1) 0s infinite;}
-@keyframes cnt92{0%,33.0591%{opacity:0}33.0601%{opacity:1}33.3323%{opacity:1}33.3333%,100%{opacity:0}}.cnt92{animation:cnt92 14.640s steps(1) 0s infinite;}
-@keyframes cnt93{0%,33.3323%{opacity:0}33.3333%{opacity:1}33.6056%{opacity:1}33.6066%,100%{opacity:0}}.cnt93{animation:cnt93 14.640s steps(1) 0s infinite;}
-@keyframes cnt94{0%,33.6056%{opacity:0}33.6066%{opacity:1}33.8788%{opacity:1}33.8798%,100%{opacity:0}}.cnt94{animation:cnt94 14.640s steps(1) 0s infinite;}
-@keyframes cnt95{0%,33.8788%{opacity:0}33.8798%{opacity:1}34.1520%{opacity:1}34.1530%,100%{opacity:0}}.cnt95{animation:cnt95 14.640s steps(1) 0s infinite;}
-@keyframes cnt96{0%,34.1520%{opacity:0}34.1530%{opacity:1}34.4252%{opacity:1}34.4262%,100%{opacity:0}}.cnt96{animation:cnt96 14.640s steps(1) 0s infinite;}
-@keyframes cnt97{0%,34.4252%{opacity:0}34.4262%{opacity:1}34.6985%{opacity:1}34.6995%,100%{opacity:0}}.cnt97{animation:cnt97 14.640s steps(1) 0s infinite;}
-@keyframes cnt98{0%,34.6985%{opacity:0}34.6995%{opacity:1}34.9717%{opacity:1}34.9727%,100%{opacity:0}}.cnt98{animation:cnt98 14.640s steps(1) 0s infinite;}
-@keyframes cnt99{0%,34.9717%{opacity:0}34.9727%{opacity:1}35.2449%{opacity:1}35.2459%,100%{opacity:0}}.cnt99{animation:cnt99 14.640s steps(1) 0s infinite;}
-@keyframes cnt100{0%,35.2449%{opacity:0}35.2459%{opacity:1}35.5181%{opacity:1}35.5191%,100%{opacity:0}}.cnt100{animation:cnt100 14.640s steps(1) 0s infinite;}
-@keyframes cnt101{0%,35.5181%{opacity:0}35.5191%{opacity:1}35.7913%{opacity:1}35.7923%,100%{opacity:0}}.cnt101{animation:cnt101 14.640s steps(1) 0s infinite;}
-@keyframes cnt102{0%,35.7913%{opacity:0}35.7923%{opacity:1}36.0646%{opacity:1}36.0656%,100%{opacity:0}}.cnt102{animation:cnt102 14.640s steps(1) 0s infinite;}
-@keyframes cnt103{0%,36.0646%{opacity:0}36.0656%{opacity:1}36.3378%{opacity:1}36.3388%,100%{opacity:0}}.cnt103{animation:cnt103 14.640s steps(1) 0s infinite;}
-@keyframes cnt104{0%,36.3378%{opacity:0}36.3388%{opacity:1}36.6110%{opacity:1}36.6120%,100%{opacity:0}}.cnt104{animation:cnt104 14.640s steps(1) 0s infinite;}
-@keyframes cnt105{0%,36.6110%{opacity:0}36.6120%{opacity:1}36.8842%{opacity:1}36.8852%,100%{opacity:0}}.cnt105{animation:cnt105 14.640s steps(1) 0s infinite;}
-@keyframes cnt106{0%,36.8842%{opacity:0}36.8852%{opacity:1}37.1575%{opacity:1}37.1585%,100%{opacity:0}}.cnt106{animation:cnt106 14.640s steps(1) 0s infinite;}
-@keyframes cnt107{0%,37.1575%{opacity:0}37.1585%{opacity:1}37.4307%{opacity:1}37.4317%,100%{opacity:0}}.cnt107{animation:cnt107 14.640s steps(1) 0s infinite;}
-@keyframes cnt108{0%,37.4307%{opacity:0}37.4317%{opacity:1}37.7039%{opacity:1}37.7049%,100%{opacity:0}}.cnt108{animation:cnt108 14.640s steps(1) 0s infinite;}
-@keyframes cnt109{0%,37.7039%{opacity:0}37.7049%{opacity:1}37.9771%{opacity:1}37.9781%,100%{opacity:0}}.cnt109{animation:cnt109 14.640s steps(1) 0s infinite;}
-@keyframes cnt110{0%,37.9771%{opacity:0}37.9781%{opacity:1}38.2504%{opacity:1}38.2514%,100%{opacity:0}}.cnt110{animation:cnt110 14.640s steps(1) 0s infinite;}
-@keyframes cnt111{0%,38.2504%{opacity:0}38.2514%{opacity:1}38.7968%{opacity:1}38.7978%,100%{opacity:0}}.cnt111{animation:cnt111 14.640s steps(1) 0s infinite;}
-@keyframes cnt112{0%,38.7968%{opacity:0}38.7978%{opacity:1}39.0700%{opacity:1}39.0710%,100%{opacity:0}}.cnt112{animation:cnt112 14.640s steps(1) 0s infinite;}
-@keyframes cnt113{0%,39.0700%{opacity:0}39.0710%{opacity:1}39.3433%{opacity:1}39.3443%,100%{opacity:0}}.cnt113{animation:cnt113 14.640s steps(1) 0s infinite;}
-@keyframes cnt114{0%,39.3433%{opacity:0}39.3443%{opacity:1}39.6165%{opacity:1}39.6175%,100%{opacity:0}}.cnt114{animation:cnt114 14.640s steps(1) 0s infinite;}
-@keyframes cnt115{0%,39.6165%{opacity:0}39.6175%{opacity:1}40.7094%{opacity:1}40.7104%,100%{opacity:0}}.cnt115{animation:cnt115 14.640s steps(1) 0s infinite;}
-@keyframes cnt116{0%,40.7094%{opacity:0}40.7104%{opacity:1}41.5291%{opacity:1}41.5301%,100%{opacity:0}}.cnt116{animation:cnt116 14.640s steps(1) 0s infinite;}
-@keyframes cnt117{0%,41.5291%{opacity:0}41.5301%{opacity:1}41.8023%{opacity:1}41.8033%,100%{opacity:0}}.cnt117{animation:cnt117 14.640s steps(1) 0s infinite;}
-@keyframes cnt118{0%,41.8023%{opacity:0}41.8033%{opacity:1}42.6220%{opacity:1}42.6230%,100%{opacity:0}}.cnt118{animation:cnt118 14.640s steps(1) 0s infinite;}
-@keyframes cnt119{0%,42.6220%{opacity:0}42.6230%{opacity:1}42.8952%{opacity:1}42.8962%,100%{opacity:0}}.cnt119{animation:cnt119 14.640s steps(1) 0s infinite;}
-@keyframes cnt120{0%,42.8952%{opacity:0}42.8962%{opacity:1}43.1684%{opacity:1}43.1694%,100%{opacity:0}}.cnt120{animation:cnt120 14.640s steps(1) 0s infinite;}
-@keyframes cnt121{0%,43.1684%{opacity:0}43.1694%{opacity:1}43.9881%{opacity:1}43.9891%,100%{opacity:0}}.cnt121{animation:cnt121 14.640s steps(1) 0s infinite;}
-@keyframes cnt122{0%,43.9881%{opacity:0}43.9891%{opacity:1}44.2613%{opacity:1}44.2623%,100%{opacity:0}}.cnt122{animation:cnt122 14.640s steps(1) 0s infinite;}
-@keyframes cnt123{0%,44.2613%{opacity:0}44.2623%{opacity:1}45.3542%{opacity:1}45.3552%,100%{opacity:0}}.cnt123{animation:cnt123 14.640s steps(1) 0s infinite;}
-@keyframes cnt124{0%,45.3542%{opacity:0}45.3552%{opacity:1}45.9006%{opacity:1}45.9016%,100%{opacity:0}}.cnt124{animation:cnt124 14.640s steps(1) 0s infinite;}
-@keyframes cnt125{0%,45.9006%{opacity:0}45.9016%{opacity:1}46.4471%{opacity:1}46.4481%,100%{opacity:0}}.cnt125{animation:cnt125 14.640s steps(1) 0s infinite;}
-@keyframes cnt126{0%,46.4471%{opacity:0}46.4481%{opacity:1}46.7203%{opacity:1}46.7213%,100%{opacity:0}}.cnt126{animation:cnt126 14.640s steps(1) 0s infinite;}
-@keyframes cnt127{0%,46.7203%{opacity:0}46.7213%{opacity:1}48.9061%{opacity:1}48.9071%,100%{opacity:0}}.cnt127{animation:cnt127 14.640s steps(1) 0s infinite;}
-@keyframes cnt128{0%,48.9061%{opacity:0}48.9071%{opacity:1}49.1793%{opacity:1}49.1803%,100%{opacity:0}}.cnt128{animation:cnt128 14.640s steps(1) 0s infinite;}
-@keyframes cnt129{0%,49.1793%{opacity:0}49.1803%{opacity:1}49.4526%{opacity:1}49.4536%,100%{opacity:0}}.cnt129{animation:cnt129 14.640s steps(1) 0s infinite;}
-@keyframes cnt130{0%,49.4526%{opacity:0}49.4536%{opacity:1}49.7258%{opacity:1}49.7268%,100%{opacity:0}}.cnt130{animation:cnt130 14.640s steps(1) 0s infinite;}
-@keyframes cnt131{0%,49.7258%{opacity:0}49.7268%{opacity:1}50.5454%{opacity:1}50.5464%,100%{opacity:0}}.cnt131{animation:cnt131 14.640s steps(1) 0s infinite;}
-@keyframes cnt132{0%,50.5454%{opacity:0}50.5464%{opacity:1}51.0919%{opacity:1}51.0929%,100%{opacity:0}}.cnt132{animation:cnt132 14.640s steps(1) 0s infinite;}
-@keyframes cnt133{0%,51.0919%{opacity:0}51.0929%{opacity:1}51.9116%{opacity:1}51.9126%,100%{opacity:0}}.cnt133{animation:cnt133 14.640s steps(1) 0s infinite;}
-@keyframes cnt134{0%,51.9116%{opacity:0}51.9126%{opacity:1}52.1848%{opacity:1}52.1858%,100%{opacity:0}}.cnt134{animation:cnt134 14.640s steps(1) 0s infinite;}
-@keyframes cnt135{0%,52.1848%{opacity:0}52.1858%{opacity:1}52.7312%{opacity:1}52.7322%,100%{opacity:0}}.cnt135{animation:cnt135 14.640s steps(1) 0s infinite;}
-@keyframes cnt136{0%,52.7312%{opacity:0}52.7322%{opacity:1}53.0045%{opacity:1}53.0055%,100%{opacity:0}}.cnt136{animation:cnt136 14.640s steps(1) 0s infinite;}
-@keyframes cnt137{0%,53.0045%{opacity:0}53.0055%{opacity:1}53.2777%{opacity:1}53.2787%,100%{opacity:0}}.cnt137{animation:cnt137 14.640s steps(1) 0s infinite;}
-@keyframes cnt138{0%,53.2777%{opacity:0}53.2787%{opacity:1}53.5509%{opacity:1}53.5519%,100%{opacity:0}}.cnt138{animation:cnt138 14.640s steps(1) 0s infinite;}
-@keyframes cnt139{0%,53.5509%{opacity:0}53.5519%{opacity:1}53.8241%{opacity:1}53.8251%,100%{opacity:0}}.cnt139{animation:cnt139 14.640s steps(1) 0s infinite;}
-@keyframes cnt140{0%,53.8241%{opacity:0}53.8251%{opacity:1}54.0974%{opacity:1}54.0984%,100%{opacity:0}}.cnt140{animation:cnt140 14.640s steps(1) 0s infinite;}
-@keyframes cnt141{0%,54.0974%{opacity:0}54.0984%{opacity:1}54.3706%{opacity:1}54.3716%,100%{opacity:0}}.cnt141{animation:cnt141 14.640s steps(1) 0s infinite;}
-@keyframes cnt142{0%,54.3706%{opacity:0}54.3716%{opacity:1}54.6438%{opacity:1}54.6448%,100%{opacity:0}}.cnt142{animation:cnt142 14.640s steps(1) 0s infinite;}
-@keyframes cnt143{0%,54.6438%{opacity:0}54.6448%{opacity:1}54.9170%{opacity:1}54.9180%,100%{opacity:0}}.cnt143{animation:cnt143 14.640s steps(1) 0s infinite;}
-@keyframes cnt144{0%,54.9170%{opacity:0}54.9180%{opacity:1}55.1903%{opacity:1}55.1913%,100%{opacity:0}}.cnt144{animation:cnt144 14.640s steps(1) 0s infinite;}
-@keyframes cnt145{0%,55.1903%{opacity:0}55.1913%{opacity:1}55.7367%{opacity:1}55.7377%,100%{opacity:0}}.cnt145{animation:cnt145 14.640s steps(1) 0s infinite;}
-@keyframes cnt146{0%,55.7367%{opacity:0}55.7377%{opacity:1}56.0099%{opacity:1}56.0109%,100%{opacity:0}}.cnt146{animation:cnt146 14.640s steps(1) 0s infinite;}
-@keyframes cnt147{0%,56.0099%{opacity:0}56.0109%{opacity:1}56.2832%{opacity:1}56.2842%,100%{opacity:0}}.cnt147{animation:cnt147 14.640s steps(1) 0s infinite;}
-@keyframes cnt148{0%,56.2832%{opacity:0}56.2842%{opacity:1}56.5564%{opacity:1}56.5574%,100%{opacity:0}}.cnt148{animation:cnt148 14.640s steps(1) 0s infinite;}
-@keyframes cnt149{0%,56.5564%{opacity:0}56.5574%{opacity:1}56.8296%{opacity:1}56.8306%,100%{opacity:0}}.cnt149{animation:cnt149 14.640s steps(1) 0s infinite;}
-@keyframes cnt150{0%,56.8296%{opacity:0}56.8306%{opacity:1}57.1028%{opacity:1}57.1038%,100%{opacity:0}}.cnt150{animation:cnt150 14.640s steps(1) 0s infinite;}
-@keyframes cnt151{0%,57.1028%{opacity:0}57.1038%{opacity:1}57.9225%{opacity:1}57.9235%,100%{opacity:0}}.cnt151{animation:cnt151 14.640s steps(1) 0s infinite;}
-@keyframes cnt152{0%,57.9225%{opacity:0}57.9235%{opacity:1}58.1957%{opacity:1}58.1967%,100%{opacity:0}}.cnt152{animation:cnt152 14.640s steps(1) 0s infinite;}
-@keyframes cnt153{0%,58.1957%{opacity:0}58.1967%{opacity:1}58.4689%{opacity:1}58.4699%,100%{opacity:0}}.cnt153{animation:cnt153 14.640s steps(1) 0s infinite;}
-@keyframes cnt154{0%,58.4689%{opacity:0}58.4699%{opacity:1}58.7422%{opacity:1}58.7432%,100%{opacity:0}}.cnt154{animation:cnt154 14.640s steps(1) 0s infinite;}
-@keyframes cnt155{0%,58.7422%{opacity:0}58.7432%{opacity:1}59.0154%{opacity:1}59.0164%,100%{opacity:0}}.cnt155{animation:cnt155 14.640s steps(1) 0s infinite;}
-@keyframes cnt156{0%,59.0154%{opacity:0}59.0164%{opacity:1}59.2886%{opacity:1}59.2896%,100%{opacity:0}}.cnt156{animation:cnt156 14.640s steps(1) 0s infinite;}
-@keyframes cnt157{0%,59.2886%{opacity:0}59.2896%{opacity:1}59.5618%{opacity:1}59.5628%,100%{opacity:0}}.cnt157{animation:cnt157 14.640s steps(1) 0s infinite;}
-@keyframes cnt158{0%,59.5618%{opacity:0}59.5628%{opacity:1}59.8351%{opacity:1}59.8361%,100%{opacity:0}}.cnt158{animation:cnt158 14.640s steps(1) 0s infinite;}
-@keyframes cnt159{0%,59.8351%{opacity:0}59.8361%{opacity:1}60.1083%{opacity:1}60.1093%,100%{opacity:0}}.cnt159{animation:cnt159 14.640s steps(1) 0s infinite;}
-@keyframes cnt160{0%,60.1083%{opacity:0}60.1093%{opacity:1}60.3815%{opacity:1}60.3825%,100%{opacity:0}}.cnt160{animation:cnt160 14.640s steps(1) 0s infinite;}
-@keyframes cnt161{0%,60.3815%{opacity:0}60.3825%{opacity:1}60.6547%{opacity:1}60.6557%,100%{opacity:0}}.cnt161{animation:cnt161 14.640s steps(1) 0s infinite;}
-@keyframes cnt162{0%,60.6547%{opacity:0}60.6557%{opacity:1}60.9280%{opacity:1}60.9290%,100%{opacity:0}}.cnt162{animation:cnt162 14.640s steps(1) 0s infinite;}
-@keyframes cnt163{0%,60.9280%{opacity:0}60.9290%{opacity:1}61.2012%{opacity:1}61.2022%,100%{opacity:0}}.cnt163{animation:cnt163 14.640s steps(1) 0s infinite;}
-@keyframes cnt164{0%,61.2012%{opacity:0}61.2022%{opacity:1}61.4744%{opacity:1}61.4754%,100%{opacity:0}}.cnt164{animation:cnt164 14.640s steps(1) 0s infinite;}
-@keyframes cnt165{0%,61.4744%{opacity:0}61.4754%{opacity:1}61.7476%{opacity:1}61.7486%,100%{opacity:0}}.cnt165{animation:cnt165 14.640s steps(1) 0s infinite;}
-@keyframes cnt166{0%,61.7476%{opacity:0}61.7486%{opacity:1}62.0209%{opacity:1}62.0219%,100%{opacity:0}}.cnt166{animation:cnt166 14.640s steps(1) 0s infinite;}
-@keyframes cnt167{0%,62.0209%{opacity:0}62.0219%{opacity:1}62.2941%{opacity:1}62.2951%,100%{opacity:0}}.cnt167{animation:cnt167 14.640s steps(1) 0s infinite;}
-@keyframes cnt168{0%,62.2941%{opacity:0}62.2951%{opacity:1}62.5673%{opacity:1}62.5683%,100%{opacity:0}}.cnt168{animation:cnt168 14.640s steps(1) 0s infinite;}
-@keyframes cnt169{0%,62.5673%{opacity:0}62.5683%{opacity:1}62.8405%{opacity:1}62.8415%,100%{opacity:0}}.cnt169{animation:cnt169 14.640s steps(1) 0s infinite;}
-@keyframes cnt170{0%,62.8405%{opacity:0}62.8415%{opacity:1}63.1138%{opacity:1}63.1148%,100%{opacity:0}}.cnt170{animation:cnt170 14.640s steps(1) 0s infinite;}
-@keyframes cnt171{0%,63.1138%{opacity:0}63.1148%{opacity:1}63.3870%{opacity:1}63.3880%,100%{opacity:0}}.cnt171{animation:cnt171 14.640s steps(1) 0s infinite;}
-@keyframes cnt172{0%,63.3870%{opacity:0}63.3880%{opacity:1}63.6602%{opacity:1}63.6612%,100%{opacity:0}}.cnt172{animation:cnt172 14.640s steps(1) 0s infinite;}
-@keyframes cnt173{0%,63.6602%{opacity:0}63.6612%{opacity:1}63.9334%{opacity:1}63.9344%,100%{opacity:0}}.cnt173{animation:cnt173 14.640s steps(1) 0s infinite;}
-@keyframes cnt174{0%,63.9334%{opacity:0}63.9344%{opacity:1}64.2067%{opacity:1}64.2077%,100%{opacity:0}}.cnt174{animation:cnt174 14.640s steps(1) 0s infinite;}
-@keyframes cnt175{0%,64.2067%{opacity:0}64.2077%{opacity:1}64.4799%{opacity:1}64.4809%,100%{opacity:0}}.cnt175{animation:cnt175 14.640s steps(1) 0s infinite;}
-@keyframes cnt176{0%,64.4799%{opacity:0}64.4809%{opacity:1}64.7531%{opacity:1}64.7541%,100%{opacity:0}}.cnt176{animation:cnt176 14.640s steps(1) 0s infinite;}
-@keyframes cnt177{0%,64.7531%{opacity:0}64.7541%{opacity:1}65.5728%{opacity:1}65.5738%,100%{opacity:0}}.cnt177{animation:cnt177 14.640s steps(1) 0s infinite;}
-@keyframes cnt178{0%,65.5728%{opacity:0}65.5738%{opacity:1}65.8460%{opacity:1}65.8470%,100%{opacity:0}}.cnt178{animation:cnt178 14.640s steps(1) 0s infinite;}
-@keyframes cnt179{0%,65.8460%{opacity:0}65.8470%{opacity:1}66.1192%{opacity:1}66.1202%,100%{opacity:0}}.cnt179{animation:cnt179 14.640s steps(1) 0s infinite;}
-@keyframes cnt180{0%,66.1192%{opacity:0}66.1202%{opacity:1}66.3924%{opacity:1}66.3934%,100%{opacity:0}}.cnt180{animation:cnt180 14.640s steps(1) 0s infinite;}
-@keyframes cnt181{0%,66.3924%{opacity:0}66.3934%{opacity:1}66.6657%{opacity:1}66.6667%,100%{opacity:0}}.cnt181{animation:cnt181 14.640s steps(1) 0s infinite;}
-@keyframes cnt182{0%,66.6657%{opacity:0}66.6667%{opacity:1}67.2121%{opacity:1}67.2131%,100%{opacity:0}}.cnt182{animation:cnt182 14.640s steps(1) 0s infinite;}
-@keyframes cnt183{0%,67.2121%{opacity:0}67.2131%{opacity:1}67.4853%{opacity:1}67.4863%,100%{opacity:0}}.cnt183{animation:cnt183 14.640s steps(1) 0s infinite;}
-@keyframes cnt184{0%,67.4853%{opacity:0}67.4863%{opacity:1}67.7586%{opacity:1}67.7596%,100%{opacity:0}}.cnt184{animation:cnt184 14.640s steps(1) 0s infinite;}
-@keyframes cnt185{0%,67.7586%{opacity:0}67.7596%{opacity:1}68.0318%{opacity:1}68.0328%,100%{opacity:0}}.cnt185{animation:cnt185 14.640s steps(1) 0s infinite;}
-@keyframes cnt186{0%,68.0318%{opacity:0}68.0328%{opacity:1}68.3050%{opacity:1}68.3060%,100%{opacity:0}}.cnt186{animation:cnt186 14.640s steps(1) 0s infinite;}
-@keyframes cnt187{0%,68.3050%{opacity:0}68.3060%{opacity:1}68.5782%{opacity:1}68.5792%,100%{opacity:0}}.cnt187{animation:cnt187 14.640s steps(1) 0s infinite;}
-@keyframes cnt188{0%,68.5782%{opacity:0}68.5792%{opacity:1}68.8515%{opacity:1}68.8525%,100%{opacity:0}}.cnt188{animation:cnt188 14.640s steps(1) 0s infinite;}
-@keyframes cnt189{0%,68.8515%{opacity:0}68.8525%{opacity:1}69.1247%{opacity:1}69.1257%,100%{opacity:0}}.cnt189{animation:cnt189 14.640s steps(1) 0s infinite;}
-@keyframes cnt190{0%,69.1247%{opacity:0}69.1257%{opacity:1}69.3979%{opacity:1}69.3989%,100%{opacity:0}}.cnt190{animation:cnt190 14.640s steps(1) 0s infinite;}
-@keyframes cnt191{0%,69.3979%{opacity:0}69.3989%{opacity:1}69.6711%{opacity:1}69.6721%,100%{opacity:0}}.cnt191{animation:cnt191 14.640s steps(1) 0s infinite;}
-@keyframes cnt192{0%,69.6711%{opacity:0}69.6721%{opacity:1}69.9444%{opacity:1}69.9454%,100%{opacity:0}}.cnt192{animation:cnt192 14.640s steps(1) 0s infinite;}
-@keyframes cnt193{0%,69.9444%{opacity:0}69.9454%{opacity:1}70.4908%{opacity:1}70.4918%,100%{opacity:0}}.cnt193{animation:cnt193 14.640s steps(1) 0s infinite;}
-@keyframes cnt194{0%,70.4908%{opacity:0}70.4918%{opacity:1}71.0373%{opacity:1}71.0383%,100%{opacity:0}}.cnt194{animation:cnt194 14.640s steps(1) 0s infinite;}
-@keyframes cnt195{0%,71.0373%{opacity:0}71.0383%{opacity:1}71.3105%{opacity:1}71.3115%,100%{opacity:0}}.cnt195{animation:cnt195 14.640s steps(1) 0s infinite;}
-@keyframes cnt196{0%,71.3105%{opacity:0}71.3115%{opacity:1}71.8569%{opacity:1}71.8579%,100%{opacity:0}}.cnt196{animation:cnt196 14.640s steps(1) 0s infinite;}
-@keyframes cnt197{0%,71.8569%{opacity:0}71.8579%{opacity:1}72.4034%{opacity:1}72.4044%,100%{opacity:0}}.cnt197{animation:cnt197 14.640s steps(1) 0s infinite;}
-@keyframes cnt198{0%,72.4034%{opacity:0}72.4044%{opacity:1}72.6766%{opacity:1}72.6776%,100%{opacity:0}}.cnt198{animation:cnt198 14.640s steps(1) 0s infinite;}
-@keyframes cnt199{0%,72.6766%{opacity:0}72.6776%{opacity:1}72.9498%{opacity:1}72.9508%,100%{opacity:0}}.cnt199{animation:cnt199 14.640s steps(1) 0s infinite;}
-@keyframes cnt200{0%,72.9498%{opacity:0}72.9508%{opacity:1}73.2230%{opacity:1}73.2240%,100%{opacity:0}}.cnt200{animation:cnt200 14.640s steps(1) 0s infinite;}
-@keyframes cnt201{0%,73.2230%{opacity:0}73.2240%{opacity:1}73.4963%{opacity:1}73.4973%,100%{opacity:0}}.cnt201{animation:cnt201 14.640s steps(1) 0s infinite;}
-@keyframes cnt202{0%,73.4963%{opacity:0}73.4973%{opacity:1}75.1356%{opacity:1}75.1366%,100%{opacity:0}}.cnt202{animation:cnt202 14.640s steps(1) 0s infinite;}
-@keyframes cnt203{0%,75.1356%{opacity:0}75.1366%{opacity:1}75.4088%{opacity:1}75.4098%,100%{opacity:0}}.cnt203{animation:cnt203 14.640s steps(1) 0s infinite;}
-@keyframes cnt204{0%,75.4088%{opacity:0}75.4098%{opacity:1}77.3214%{opacity:1}77.3224%,100%{opacity:0}}.cnt204{animation:cnt204 14.640s steps(1) 0s infinite;}
-@keyframes cnt205{0%,77.3214%{opacity:0}77.3224%{opacity:1}77.5946%{opacity:1}77.5956%,100%{opacity:0}}.cnt205{animation:cnt205 14.640s steps(1) 0s infinite;}
-@keyframes cnt206{0%,77.5946%{opacity:0}77.5956%{opacity:1}77.8679%{opacity:1}77.8689%,100%{opacity:0}}.cnt206{animation:cnt206 14.640s steps(1) 0s infinite;}
-@keyframes cnt207{0%,77.8679%{opacity:0}77.8689%{opacity:1}78.4143%{opacity:1}78.4153%,100%{opacity:0}}.cnt207{animation:cnt207 14.640s steps(1) 0s infinite;}
-@keyframes cnt208{0%,78.4143%{opacity:0}78.4153%{opacity:1}78.6875%{opacity:1}78.6885%,100%{opacity:0}}.cnt208{animation:cnt208 14.640s steps(1) 0s infinite;}
-@keyframes cnt209{0%,78.6875%{opacity:0}78.6885%{opacity:1}78.9607%{opacity:1}78.9617%,100%{opacity:0}}.cnt209{animation:cnt209 14.640s steps(1) 0s infinite;}
-@keyframes cnt210{0%,78.9607%{opacity:0}78.9617%{opacity:1}79.2340%{opacity:1}79.2350%,100%{opacity:0}}.cnt210{animation:cnt210 14.640s steps(1) 0s infinite;}
-@keyframes cnt211{0%,79.2340%{opacity:0}79.2350%{opacity:1}79.5072%{opacity:1}79.5082%,100%{opacity:0}}.cnt211{animation:cnt211 14.640s steps(1) 0s infinite;}
-@keyframes cnt212{0%,79.5072%{opacity:0}79.5082%{opacity:1}79.7804%{opacity:1}79.7814%,100%{opacity:0}}.cnt212{animation:cnt212 14.640s steps(1) 0s infinite;}
-@keyframes cnt213{0%,79.7804%{opacity:0}79.7814%{opacity:1}80.6001%{opacity:1}80.6011%,100%{opacity:0}}.cnt213{animation:cnt213 14.640s steps(1) 0s infinite;}
-@keyframes cnt214{0%,80.6001%{opacity:0}80.6011%{opacity:1}80.8733%{opacity:1}80.8743%,100%{opacity:0}}.cnt214{animation:cnt214 14.640s steps(1) 0s infinite;}
-@keyframes cnt215{0%,80.8733%{opacity:0}80.8743%{opacity:1}81.1465%{opacity:1}81.1475%,100%{opacity:0}}.cnt215{animation:cnt215 14.640s steps(1) 0s infinite;}
-@keyframes cnt216{0%,81.1465%{opacity:0}81.1475%{opacity:1}83.0591%{opacity:1}83.0601%,100%{opacity:0}}.cnt216{animation:cnt216 14.640s steps(1) 0s infinite;}
-@keyframes cnt217{0%,83.0591%{opacity:0}83.0601%{opacity:1}83.3323%{opacity:1}83.3333%,100%{opacity:0}}.cnt217{animation:cnt217 14.640s steps(1) 0s infinite;}
-@keyframes cnt218{0%,83.3323%{opacity:0}83.3333%{opacity:1}83.8788%{opacity:1}83.8798%,100%{opacity:0}}.cnt218{animation:cnt218 14.640s steps(1) 0s infinite;}
-@keyframes cnt219{0%,83.8788%{opacity:0}83.8798%{opacity:1}84.1520%{opacity:1}84.1530%,100%{opacity:0}}.cnt219{animation:cnt219 14.640s steps(1) 0s infinite;}
-@keyframes cnt220{0%,84.1520%{opacity:0}84.1530%{opacity:1}84.4252%{opacity:1}84.4262%,100%{opacity:0}}.cnt220{animation:cnt220 14.640s steps(1) 0s infinite;}
-@keyframes cnt221{0%,84.4252%{opacity:0}84.4262%{opacity:1}84.6985%{opacity:1}84.6995%,100%{opacity:0}}.cnt221{animation:cnt221 14.640s steps(1) 0s infinite;}
-@keyframes cnt222{0%,84.6985%{opacity:0}84.6995%{opacity:1}85.2449%{opacity:1}85.2459%,100%{opacity:0}}.cnt222{animation:cnt222 14.640s steps(1) 0s infinite;}
-@keyframes cnt223{0%,85.2449%{opacity:0}85.2459%{opacity:1}85.5181%{opacity:1}85.5191%,100%{opacity:0}}.cnt223{animation:cnt223 14.640s steps(1) 0s infinite;}
-@keyframes cnt224{0%,85.5181%{opacity:0}85.5191%{opacity:1}85.7913%{opacity:1}85.7923%,100%{opacity:0}}.cnt224{animation:cnt224 14.640s steps(1) 0s infinite;}
-@keyframes cnt225{0%,85.7913%{opacity:0}85.7923%{opacity:1}86.0646%{opacity:1}86.0656%,100%{opacity:0}}.cnt225{animation:cnt225 14.640s steps(1) 0s infinite;}
-@keyframes cnt226{0%,86.0646%{opacity:0}86.0656%{opacity:1}86.3378%{opacity:1}86.3388%,100%{opacity:0}}.cnt226{animation:cnt226 14.640s steps(1) 0s infinite;}
-@keyframes cnt227{0%,86.3378%{opacity:0}86.3388%{opacity:1}86.6110%{opacity:1}86.6120%,100%{opacity:0}}.cnt227{animation:cnt227 14.640s steps(1) 0s infinite;}
-@keyframes cnt228{0%,86.6110%{opacity:0}86.6120%{opacity:1}86.8842%{opacity:1}86.8852%,100%{opacity:0}}.cnt228{animation:cnt228 14.640s steps(1) 0s infinite;}
-@keyframes cnt229{0%,86.8842%{opacity:0}86.8852%{opacity:1}87.1575%{opacity:1}87.1585%,100%{opacity:0}}.cnt229{animation:cnt229 14.640s steps(1) 0s infinite;}
-@keyframes cnt230{0%,87.1575%{opacity:0}87.1585%{opacity:1}87.4307%{opacity:1}87.4317%,100%{opacity:0}}.cnt230{animation:cnt230 14.640s steps(1) 0s infinite;}
-@keyframes cnt231{0%,87.4307%{opacity:0}87.4317%{opacity:1}87.7039%{opacity:1}87.7049%,100%{opacity:0}}.cnt231{animation:cnt231 14.640s steps(1) 0s infinite;}
-@keyframes cnt232{0%,87.7039%{opacity:0}87.7049%{opacity:1}87.9771%{opacity:1}87.9781%,100%{opacity:0}}.cnt232{animation:cnt232 14.640s steps(1) 0s infinite;}
-@keyframes cnt233{0%,87.9771%{opacity:0}87.9781%{opacity:1}88.2504%{opacity:1}88.2514%,100%{opacity:0}}.cnt233{animation:cnt233 14.640s steps(1) 0s infinite;}
-@keyframes cnt234{0%,88.2504%{opacity:0}88.2514%{opacity:1}88.5236%{opacity:1}88.5246%,100%{opacity:0}}.cnt234{animation:cnt234 14.640s steps(1) 0s infinite;}
-@keyframes cnt235{0%,88.5236%{opacity:0}88.5246%{opacity:1}88.7968%{opacity:1}88.7978%,100%{opacity:0}}.cnt235{animation:cnt235 14.640s steps(1) 0s infinite;}
-@keyframes cnt236{0%,88.7968%{opacity:0}88.7978%{opacity:1}89.0700%{opacity:1}89.0710%,100%{opacity:0}}.cnt236{animation:cnt236 14.640s steps(1) 0s infinite;}
-@keyframes cnt237{0%,89.0700%{opacity:0}89.0710%{opacity:1}89.3433%{opacity:1}89.3443%,100%{opacity:0}}.cnt237{animation:cnt237 14.640s steps(1) 0s infinite;}
-@keyframes cnt238{0%,89.3433%{opacity:0}89.3443%{opacity:1}89.6165%{opacity:1}89.6175%,100%{opacity:0}}.cnt238{animation:cnt238 14.640s steps(1) 0s infinite;}
-@keyframes cnt239{0%,89.6165%{opacity:0}89.6175%{opacity:1}89.8897%{opacity:1}89.8907%,100%{opacity:0}}.cnt239{animation:cnt239 14.640s steps(1) 0s infinite;}
-@keyframes cnt240{0%,89.8897%{opacity:0}89.8907%{opacity:1}90.1629%{opacity:1}90.1639%,100%{opacity:0}}.cnt240{animation:cnt240 14.640s steps(1) 0s infinite;}
-@keyframes cnt241{0%,90.1629%{opacity:0}90.1639%{opacity:1}90.4362%{opacity:1}90.4372%,100%{opacity:0}}.cnt241{animation:cnt241 14.640s steps(1) 0s infinite;}
-@keyframes cnt242{0%,90.4362%{opacity:0}90.4372%{opacity:1}90.7094%{opacity:1}90.7104%,100%{opacity:0}}.cnt242{animation:cnt242 14.640s steps(1) 0s infinite;}
-@keyframes cnt243{0%,90.7094%{opacity:0}90.7104%{opacity:1}91.5291%{opacity:1}91.5301%,100%{opacity:0}}.cnt243{animation:cnt243 14.640s steps(1) 0s infinite;}
-@keyframes cnt244{0%,91.5291%{opacity:0}91.5301%{opacity:1}92.0755%{opacity:1}92.0765%,100%{opacity:0}}.cnt244{animation:cnt244 14.640s steps(1) 0s infinite;}
-@keyframes cnt245{0%,92.0755%{opacity:0}92.0765%{opacity:1}92.3487%{opacity:1}92.3497%,100%{opacity:0}}.cnt245{animation:cnt245 14.640s steps(1) 0s infinite;}
-@keyframes cnt246{0%,92.3487%{opacity:0}92.3497%{opacity:1}92.6220%{opacity:1}92.6230%,100%{opacity:0}}.cnt246{animation:cnt246 14.640s steps(1) 0s infinite;}
-@keyframes cnt247{0%,92.6220%{opacity:0}92.6230%{opacity:1}92.8952%{opacity:1}92.8962%,100%{opacity:0}}.cnt247{animation:cnt247 14.640s steps(1) 0s infinite;}
-@keyframes cnt248{0%,92.8952%{opacity:0}92.8962%{opacity:1}93.1684%{opacity:1}93.1694%,100%{opacity:0}}.cnt248{animation:cnt248 14.640s steps(1) 0s infinite;}
-@keyframes cnt249{0%,93.1684%{opacity:0}93.1694%{opacity:1}93.4416%{opacity:1}93.4426%,100%{opacity:0}}.cnt249{animation:cnt249 14.640s steps(1) 0s infinite;}
-@keyframes cnt250{0%,93.4416%{opacity:0}93.4426%{opacity:1}93.7148%{opacity:1}93.7158%,100%{opacity:0}}.cnt250{animation:cnt250 14.640s steps(1) 0s infinite;}
-@keyframes cnt251{0%,93.7148%{opacity:0}93.7158%{opacity:1}93.9881%{opacity:1}93.9891%,100%{opacity:0}}.cnt251{animation:cnt251 14.640s steps(1) 0s infinite;}
-@keyframes cnt252{0%,93.9881%{opacity:0}93.9891%{opacity:1}94.2613%{opacity:1}94.2623%,100%{opacity:0}}.cnt252{animation:cnt252 14.640s steps(1) 0s infinite;}
-@keyframes cnt253{0%,94.2613%{opacity:0}94.2623%{opacity:1}94.5345%{opacity:1}94.5355%,100%{opacity:0}}.cnt253{animation:cnt253 14.640s steps(1) 0s infinite;}
-@keyframes cnt254{0%,94.5345%{opacity:0}94.5355%{opacity:1}95.3542%{opacity:1}95.3552%,100%{opacity:0}}.cnt254{animation:cnt254 14.640s steps(1) 0s infinite;}
-@keyframes cnt255{0%,95.3542%{opacity:0}95.3552%{opacity:1}95.6274%{opacity:1}95.6284%,100%{opacity:0}}.cnt255{animation:cnt255 14.640s steps(1) 0s infinite;}
-@keyframes cnt256{0%,95.6274%{opacity:0}95.6284%{opacity:1}95.9006%{opacity:1}95.9016%,100%{opacity:0}}.cnt256{animation:cnt256 14.640s steps(1) 0s infinite;}
-@keyframes cnt257{0%,95.9006%{opacity:0}95.9016%{opacity:1}96.1739%{opacity:1}96.1749%,100%{opacity:0}}.cnt257{animation:cnt257 14.640s steps(1) 0s infinite;}
-@keyframes cnt258{0%,96.1739%{opacity:0}96.1749%{opacity:1}96.4471%{opacity:1}96.4481%,100%{opacity:0}}.cnt258{animation:cnt258 14.640s steps(1) 0s infinite;}
-@keyframes cnt259{0%,96.4471%{opacity:0}96.4481%{opacity:1}96.7203%{opacity:1}96.7213%,100%{opacity:0}}.cnt259{animation:cnt259 14.640s steps(1) 0s infinite;}
-@keyframes cnt260{0%,96.7203%{opacity:0}96.7213%{opacity:1}96.9935%{opacity:1}96.9945%,100%{opacity:0}}.cnt260{animation:cnt260 14.640s steps(1) 0s infinite;}
-@keyframes cnt261{0%,96.9935%{opacity:0}96.9945%{opacity:1}97.2668%{opacity:1}97.2678%,100%{opacity:0}}.cnt261{animation:cnt261 14.640s steps(1) 0s infinite;}
-@keyframes cnt262{0%,97.2668%{opacity:0}97.2678%{opacity:1}97.5400%{opacity:1}97.5410%,100%{opacity:0}}.cnt262{animation:cnt262 14.640s steps(1) 0s infinite;}
-@keyframes cnt263{0%,97.5400%{opacity:0}97.5410%{opacity:1}97.8132%{opacity:1}97.8142%,100%{opacity:0}}.cnt263{animation:cnt263 14.640s steps(1) 0s infinite;}
-@keyframes cnt264{0%,97.8132%{opacity:0}97.8142%{opacity:1}98.0864%{opacity:1}98.0874%,100%{opacity:0}}.cnt264{animation:cnt264 14.640s steps(1) 0s infinite;}
-@keyframes cnt265{0%,98.0864%{opacity:0}98.0874%{opacity:1}98.3597%{opacity:1}98.3607%,100%{opacity:0}}.cnt265{animation:cnt265 14.640s steps(1) 0s infinite;}
-@keyframes cnt266{0%,98.3597%{opacity:0}98.3607%{opacity:1}98.6329%{opacity:1}98.6339%,100%{opacity:0}}.cnt266{animation:cnt266 14.640s steps(1) 0s infinite;}
-@keyframes cnt267{0%,98.6329%{opacity:0}98.6339%{opacity:1}98.9061%{opacity:1}98.9071%,100%{opacity:0}}.cnt267{animation:cnt267 14.640s steps(1) 0s infinite;}
-@keyframes cnt268{0%,98.9061%{opacity:0}98.9071%{opacity:1}99.1793%{opacity:1}99.1803%,100%{opacity:0}}.cnt268{animation:cnt268 14.640s steps(1) 0s infinite;}
-@keyframes cnt269{0%,99.1793%{opacity:0}99.1803%{opacity:1}99.4526%{opacity:1}99.4536%,100%{opacity:0}}.cnt269{animation:cnt269 14.640s steps(1) 0s infinite;}
-@keyframes cnt270{0%,99.4526%{opacity:0}99.4536%{opacity:1}99.7258%{opacity:1}99.7268%,100%{opacity:0}}.cnt270{animation:cnt270 14.640s steps(1) 0s infinite;}
-@keyframes cnt271{0%,99.7258%{opacity:0}99.7268%{opacity:1}99.9990%{opacity:1}100.0000%,100%{opacity:0}}.cnt271{animation:cnt271 14.640s steps(1) 0s infinite;}
+@keyframes cnt79{0%,28.9607%{opacity:0}28.9617%{opacity:1}29.2340%{opacity:1}29.2350%,100%{opacity:0}}.cnt79{animation:cnt79 14.640s steps(1) 0s infinite;}
+@keyframes cnt80{0%,29.2340%{opacity:0}29.2350%{opacity:1}29.5072%{opacity:1}29.5082%,100%{opacity:0}}.cnt80{animation:cnt80 14.640s steps(1) 0s infinite;}
+@keyframes cnt81{0%,29.5072%{opacity:0}29.5082%{opacity:1}29.7804%{opacity:1}29.7814%,100%{opacity:0}}.cnt81{animation:cnt81 14.640s steps(1) 0s infinite;}
+@keyframes cnt82{0%,29.7804%{opacity:0}29.7814%{opacity:1}30.3269%{opacity:1}30.3279%,100%{opacity:0}}.cnt82{animation:cnt82 14.640s steps(1) 0s infinite;}
+@keyframes cnt83{0%,30.3269%{opacity:0}30.3279%{opacity:1}30.6001%{opacity:1}30.6011%,100%{opacity:0}}.cnt83{animation:cnt83 14.640s steps(1) 0s infinite;}
+@keyframes cnt84{0%,30.6001%{opacity:0}30.6011%{opacity:1}30.8733%{opacity:1}30.8743%,100%{opacity:0}}.cnt84{animation:cnt84 14.640s steps(1) 0s infinite;}
+@keyframes cnt85{0%,30.8733%{opacity:0}30.8743%{opacity:1}31.1465%{opacity:1}31.1475%,100%{opacity:0}}.cnt85{animation:cnt85 14.640s steps(1) 0s infinite;}
+@keyframes cnt86{0%,31.1465%{opacity:0}31.1475%{opacity:1}31.4198%{opacity:1}31.4208%,100%{opacity:0}}.cnt86{animation:cnt86 14.640s steps(1) 0s infinite;}
+@keyframes cnt87{0%,31.4198%{opacity:0}31.4208%{opacity:1}31.6930%{opacity:1}31.6940%,100%{opacity:0}}.cnt87{animation:cnt87 14.640s steps(1) 0s infinite;}
+@keyframes cnt88{0%,31.6930%{opacity:0}31.6940%{opacity:1}31.9662%{opacity:1}31.9672%,100%{opacity:0}}.cnt88{animation:cnt88 14.640s steps(1) 0s infinite;}
+@keyframes cnt89{0%,31.9662%{opacity:0}31.9672%{opacity:1}32.2394%{opacity:1}32.2404%,100%{opacity:0}}.cnt89{animation:cnt89 14.640s steps(1) 0s infinite;}
+@keyframes cnt90{0%,32.2394%{opacity:0}32.2404%{opacity:1}32.5127%{opacity:1}32.5137%,100%{opacity:0}}.cnt90{animation:cnt90 14.640s steps(1) 0s infinite;}
+@keyframes cnt91{0%,32.5127%{opacity:0}32.5137%{opacity:1}32.7859%{opacity:1}32.7869%,100%{opacity:0}}.cnt91{animation:cnt91 14.640s steps(1) 0s infinite;}
+@keyframes cnt92{0%,32.7859%{opacity:0}32.7869%{opacity:1}33.0591%{opacity:1}33.0601%,100%{opacity:0}}.cnt92{animation:cnt92 14.640s steps(1) 0s infinite;}
+@keyframes cnt93{0%,33.0591%{opacity:0}33.0601%{opacity:1}33.3323%{opacity:1}33.3333%,100%{opacity:0}}.cnt93{animation:cnt93 14.640s steps(1) 0s infinite;}
+@keyframes cnt94{0%,33.3323%{opacity:0}33.3333%{opacity:1}33.6056%{opacity:1}33.6066%,100%{opacity:0}}.cnt94{animation:cnt94 14.640s steps(1) 0s infinite;}
+@keyframes cnt95{0%,33.6056%{opacity:0}33.6066%{opacity:1}33.8788%{opacity:1}33.8798%,100%{opacity:0}}.cnt95{animation:cnt95 14.640s steps(1) 0s infinite;}
+@keyframes cnt96{0%,33.8788%{opacity:0}33.8798%{opacity:1}34.1520%{opacity:1}34.1530%,100%{opacity:0}}.cnt96{animation:cnt96 14.640s steps(1) 0s infinite;}
+@keyframes cnt97{0%,34.1520%{opacity:0}34.1530%{opacity:1}34.4252%{opacity:1}34.4262%,100%{opacity:0}}.cnt97{animation:cnt97 14.640s steps(1) 0s infinite;}
+@keyframes cnt98{0%,34.4252%{opacity:0}34.4262%{opacity:1}34.6985%{opacity:1}34.6995%,100%{opacity:0}}.cnt98{animation:cnt98 14.640s steps(1) 0s infinite;}
+@keyframes cnt99{0%,34.6985%{opacity:0}34.6995%{opacity:1}34.9717%{opacity:1}34.9727%,100%{opacity:0}}.cnt99{animation:cnt99 14.640s steps(1) 0s infinite;}
+@keyframes cnt100{0%,34.9717%{opacity:0}34.9727%{opacity:1}35.2449%{opacity:1}35.2459%,100%{opacity:0}}.cnt100{animation:cnt100 14.640s steps(1) 0s infinite;}
+@keyframes cnt101{0%,35.2449%{opacity:0}35.2459%{opacity:1}35.5181%{opacity:1}35.5191%,100%{opacity:0}}.cnt101{animation:cnt101 14.640s steps(1) 0s infinite;}
+@keyframes cnt102{0%,35.5181%{opacity:0}35.5191%{opacity:1}35.7913%{opacity:1}35.7923%,100%{opacity:0}}.cnt102{animation:cnt102 14.640s steps(1) 0s infinite;}
+@keyframes cnt103{0%,35.7913%{opacity:0}35.7923%{opacity:1}36.0646%{opacity:1}36.0656%,100%{opacity:0}}.cnt103{animation:cnt103 14.640s steps(1) 0s infinite;}
+@keyframes cnt104{0%,36.0646%{opacity:0}36.0656%{opacity:1}36.3378%{opacity:1}36.3388%,100%{opacity:0}}.cnt104{animation:cnt104 14.640s steps(1) 0s infinite;}
+@keyframes cnt105{0%,36.3378%{opacity:0}36.3388%{opacity:1}36.6110%{opacity:1}36.6120%,100%{opacity:0}}.cnt105{animation:cnt105 14.640s steps(1) 0s infinite;}
+@keyframes cnt106{0%,36.6110%{opacity:0}36.6120%{opacity:1}36.8842%{opacity:1}36.8852%,100%{opacity:0}}.cnt106{animation:cnt106 14.640s steps(1) 0s infinite;}
+@keyframes cnt107{0%,36.8842%{opacity:0}36.8852%{opacity:1}37.1575%{opacity:1}37.1585%,100%{opacity:0}}.cnt107{animation:cnt107 14.640s steps(1) 0s infinite;}
+@keyframes cnt108{0%,37.1575%{opacity:0}37.1585%{opacity:1}37.4307%{opacity:1}37.4317%,100%{opacity:0}}.cnt108{animation:cnt108 14.640s steps(1) 0s infinite;}
+@keyframes cnt109{0%,37.4307%{opacity:0}37.4317%{opacity:1}37.7039%{opacity:1}37.7049%,100%{opacity:0}}.cnt109{animation:cnt109 14.640s steps(1) 0s infinite;}
+@keyframes cnt110{0%,37.7039%{opacity:0}37.7049%{opacity:1}37.9771%{opacity:1}37.9781%,100%{opacity:0}}.cnt110{animation:cnt110 14.640s steps(1) 0s infinite;}
+@keyframes cnt111{0%,37.9771%{opacity:0}37.9781%{opacity:1}38.2504%{opacity:1}38.2514%,100%{opacity:0}}.cnt111{animation:cnt111 14.640s steps(1) 0s infinite;}
+@keyframes cnt112{0%,38.2504%{opacity:0}38.2514%{opacity:1}38.7968%{opacity:1}38.7978%,100%{opacity:0}}.cnt112{animation:cnt112 14.640s steps(1) 0s infinite;}
+@keyframes cnt113{0%,38.7968%{opacity:0}38.7978%{opacity:1}39.0700%{opacity:1}39.0710%,100%{opacity:0}}.cnt113{animation:cnt113 14.640s steps(1) 0s infinite;}
+@keyframes cnt114{0%,39.0700%{opacity:0}39.0710%{opacity:1}39.3433%{opacity:1}39.3443%,100%{opacity:0}}.cnt114{animation:cnt114 14.640s steps(1) 0s infinite;}
+@keyframes cnt115{0%,39.3433%{opacity:0}39.3443%{opacity:1}39.6165%{opacity:1}39.6175%,100%{opacity:0}}.cnt115{animation:cnt115 14.640s steps(1) 0s infinite;}
+@keyframes cnt116{0%,39.6165%{opacity:0}39.6175%{opacity:1}40.7094%{opacity:1}40.7104%,100%{opacity:0}}.cnt116{animation:cnt116 14.640s steps(1) 0s infinite;}
+@keyframes cnt117{0%,40.7094%{opacity:0}40.7104%{opacity:1}41.5291%{opacity:1}41.5301%,100%{opacity:0}}.cnt117{animation:cnt117 14.640s steps(1) 0s infinite;}
+@keyframes cnt118{0%,41.5291%{opacity:0}41.5301%{opacity:1}41.8023%{opacity:1}41.8033%,100%{opacity:0}}.cnt118{animation:cnt118 14.640s steps(1) 0s infinite;}
+@keyframes cnt119{0%,41.8023%{opacity:0}41.8033%{opacity:1}42.6220%{opacity:1}42.6230%,100%{opacity:0}}.cnt119{animation:cnt119 14.640s steps(1) 0s infinite;}
+@keyframes cnt120{0%,42.6220%{opacity:0}42.6230%{opacity:1}42.8952%{opacity:1}42.8962%,100%{opacity:0}}.cnt120{animation:cnt120 14.640s steps(1) 0s infinite;}
+@keyframes cnt121{0%,42.8952%{opacity:0}42.8962%{opacity:1}43.1684%{opacity:1}43.1694%,100%{opacity:0}}.cnt121{animation:cnt121 14.640s steps(1) 0s infinite;}
+@keyframes cnt122{0%,43.1684%{opacity:0}43.1694%{opacity:1}43.9881%{opacity:1}43.9891%,100%{opacity:0}}.cnt122{animation:cnt122 14.640s steps(1) 0s infinite;}
+@keyframes cnt123{0%,43.9881%{opacity:0}43.9891%{opacity:1}44.2613%{opacity:1}44.2623%,100%{opacity:0}}.cnt123{animation:cnt123 14.640s steps(1) 0s infinite;}
+@keyframes cnt124{0%,44.2613%{opacity:0}44.2623%{opacity:1}45.3542%{opacity:1}45.3552%,100%{opacity:0}}.cnt124{animation:cnt124 14.640s steps(1) 0s infinite;}
+@keyframes cnt125{0%,45.3542%{opacity:0}45.3552%{opacity:1}45.9006%{opacity:1}45.9016%,100%{opacity:0}}.cnt125{animation:cnt125 14.640s steps(1) 0s infinite;}
+@keyframes cnt126{0%,45.9006%{opacity:0}45.9016%{opacity:1}46.4471%{opacity:1}46.4481%,100%{opacity:0}}.cnt126{animation:cnt126 14.640s steps(1) 0s infinite;}
+@keyframes cnt127{0%,46.4471%{opacity:0}46.4481%{opacity:1}46.7203%{opacity:1}46.7213%,100%{opacity:0}}.cnt127{animation:cnt127 14.640s steps(1) 0s infinite;}
+@keyframes cnt128{0%,46.7203%{opacity:0}46.7213%{opacity:1}48.9061%{opacity:1}48.9071%,100%{opacity:0}}.cnt128{animation:cnt128 14.640s steps(1) 0s infinite;}
+@keyframes cnt129{0%,48.9061%{opacity:0}48.9071%{opacity:1}49.1793%{opacity:1}49.1803%,100%{opacity:0}}.cnt129{animation:cnt129 14.640s steps(1) 0s infinite;}
+@keyframes cnt130{0%,49.1793%{opacity:0}49.1803%{opacity:1}49.4526%{opacity:1}49.4536%,100%{opacity:0}}.cnt130{animation:cnt130 14.640s steps(1) 0s infinite;}
+@keyframes cnt131{0%,49.4526%{opacity:0}49.4536%{opacity:1}49.7258%{opacity:1}49.7268%,100%{opacity:0}}.cnt131{animation:cnt131 14.640s steps(1) 0s infinite;}
+@keyframes cnt132{0%,49.7258%{opacity:0}49.7268%{opacity:1}50.5454%{opacity:1}50.5464%,100%{opacity:0}}.cnt132{animation:cnt132 14.640s steps(1) 0s infinite;}
+@keyframes cnt133{0%,50.5454%{opacity:0}50.5464%{opacity:1}51.0919%{opacity:1}51.0929%,100%{opacity:0}}.cnt133{animation:cnt133 14.640s steps(1) 0s infinite;}
+@keyframes cnt134{0%,51.0919%{opacity:0}51.0929%{opacity:1}51.9116%{opacity:1}51.9126%,100%{opacity:0}}.cnt134{animation:cnt134 14.640s steps(1) 0s infinite;}
+@keyframes cnt135{0%,51.9116%{opacity:0}51.9126%{opacity:1}52.1848%{opacity:1}52.1858%,100%{opacity:0}}.cnt135{animation:cnt135 14.640s steps(1) 0s infinite;}
+@keyframes cnt136{0%,52.1848%{opacity:0}52.1858%{opacity:1}52.7312%{opacity:1}52.7322%,100%{opacity:0}}.cnt136{animation:cnt136 14.640s steps(1) 0s infinite;}
+@keyframes cnt137{0%,52.7312%{opacity:0}52.7322%{opacity:1}53.0045%{opacity:1}53.0055%,100%{opacity:0}}.cnt137{animation:cnt137 14.640s steps(1) 0s infinite;}
+@keyframes cnt138{0%,53.0045%{opacity:0}53.0055%{opacity:1}53.2777%{opacity:1}53.2787%,100%{opacity:0}}.cnt138{animation:cnt138 14.640s steps(1) 0s infinite;}
+@keyframes cnt139{0%,53.2777%{opacity:0}53.2787%{opacity:1}53.5509%{opacity:1}53.5519%,100%{opacity:0}}.cnt139{animation:cnt139 14.640s steps(1) 0s infinite;}
+@keyframes cnt140{0%,53.5509%{opacity:0}53.5519%{opacity:1}53.8241%{opacity:1}53.8251%,100%{opacity:0}}.cnt140{animation:cnt140 14.640s steps(1) 0s infinite;}
+@keyframes cnt141{0%,53.8241%{opacity:0}53.8251%{opacity:1}54.0974%{opacity:1}54.0984%,100%{opacity:0}}.cnt141{animation:cnt141 14.640s steps(1) 0s infinite;}
+@keyframes cnt142{0%,54.0974%{opacity:0}54.0984%{opacity:1}54.3706%{opacity:1}54.3716%,100%{opacity:0}}.cnt142{animation:cnt142 14.640s steps(1) 0s infinite;}
+@keyframes cnt143{0%,54.3706%{opacity:0}54.3716%{opacity:1}54.6438%{opacity:1}54.6448%,100%{opacity:0}}.cnt143{animation:cnt143 14.640s steps(1) 0s infinite;}
+@keyframes cnt144{0%,54.6438%{opacity:0}54.6448%{opacity:1}54.9170%{opacity:1}54.9180%,100%{opacity:0}}.cnt144{animation:cnt144 14.640s steps(1) 0s infinite;}
+@keyframes cnt145{0%,54.9170%{opacity:0}54.9180%{opacity:1}55.1903%{opacity:1}55.1913%,100%{opacity:0}}.cnt145{animation:cnt145 14.640s steps(1) 0s infinite;}
+@keyframes cnt146{0%,55.1903%{opacity:0}55.1913%{opacity:1}55.7367%{opacity:1}55.7377%,100%{opacity:0}}.cnt146{animation:cnt146 14.640s steps(1) 0s infinite;}
+@keyframes cnt147{0%,55.7367%{opacity:0}55.7377%{opacity:1}56.0099%{opacity:1}56.0109%,100%{opacity:0}}.cnt147{animation:cnt147 14.640s steps(1) 0s infinite;}
+@keyframes cnt148{0%,56.0099%{opacity:0}56.0109%{opacity:1}56.2832%{opacity:1}56.2842%,100%{opacity:0}}.cnt148{animation:cnt148 14.640s steps(1) 0s infinite;}
+@keyframes cnt149{0%,56.2832%{opacity:0}56.2842%{opacity:1}56.5564%{opacity:1}56.5574%,100%{opacity:0}}.cnt149{animation:cnt149 14.640s steps(1) 0s infinite;}
+@keyframes cnt150{0%,56.5564%{opacity:0}56.5574%{opacity:1}56.8296%{opacity:1}56.8306%,100%{opacity:0}}.cnt150{animation:cnt150 14.640s steps(1) 0s infinite;}
+@keyframes cnt151{0%,56.8296%{opacity:0}56.8306%{opacity:1}57.1028%{opacity:1}57.1038%,100%{opacity:0}}.cnt151{animation:cnt151 14.640s steps(1) 0s infinite;}
+@keyframes cnt152{0%,57.1028%{opacity:0}57.1038%{opacity:1}57.9225%{opacity:1}57.9235%,100%{opacity:0}}.cnt152{animation:cnt152 14.640s steps(1) 0s infinite;}
+@keyframes cnt153{0%,57.9225%{opacity:0}57.9235%{opacity:1}58.1957%{opacity:1}58.1967%,100%{opacity:0}}.cnt153{animation:cnt153 14.640s steps(1) 0s infinite;}
+@keyframes cnt154{0%,58.1957%{opacity:0}58.1967%{opacity:1}58.4689%{opacity:1}58.4699%,100%{opacity:0}}.cnt154{animation:cnt154 14.640s steps(1) 0s infinite;}
+@keyframes cnt155{0%,58.4689%{opacity:0}58.4699%{opacity:1}58.7422%{opacity:1}58.7432%,100%{opacity:0}}.cnt155{animation:cnt155 14.640s steps(1) 0s infinite;}
+@keyframes cnt156{0%,58.7422%{opacity:0}58.7432%{opacity:1}59.0154%{opacity:1}59.0164%,100%{opacity:0}}.cnt156{animation:cnt156 14.640s steps(1) 0s infinite;}
+@keyframes cnt157{0%,59.0154%{opacity:0}59.0164%{opacity:1}59.2886%{opacity:1}59.2896%,100%{opacity:0}}.cnt157{animation:cnt157 14.640s steps(1) 0s infinite;}
+@keyframes cnt158{0%,59.2886%{opacity:0}59.2896%{opacity:1}59.5618%{opacity:1}59.5628%,100%{opacity:0}}.cnt158{animation:cnt158 14.640s steps(1) 0s infinite;}
+@keyframes cnt159{0%,59.5618%{opacity:0}59.5628%{opacity:1}59.8351%{opacity:1}59.8361%,100%{opacity:0}}.cnt159{animation:cnt159 14.640s steps(1) 0s infinite;}
+@keyframes cnt160{0%,59.8351%{opacity:0}59.8361%{opacity:1}60.1083%{opacity:1}60.1093%,100%{opacity:0}}.cnt160{animation:cnt160 14.640s steps(1) 0s infinite;}
+@keyframes cnt161{0%,60.1083%{opacity:0}60.1093%{opacity:1}60.3815%{opacity:1}60.3825%,100%{opacity:0}}.cnt161{animation:cnt161 14.640s steps(1) 0s infinite;}
+@keyframes cnt162{0%,60.3815%{opacity:0}60.3825%{opacity:1}60.6547%{opacity:1}60.6557%,100%{opacity:0}}.cnt162{animation:cnt162 14.640s steps(1) 0s infinite;}
+@keyframes cnt163{0%,60.6547%{opacity:0}60.6557%{opacity:1}60.9280%{opacity:1}60.9290%,100%{opacity:0}}.cnt163{animation:cnt163 14.640s steps(1) 0s infinite;}
+@keyframes cnt164{0%,60.9280%{opacity:0}60.9290%{opacity:1}61.2012%{opacity:1}61.2022%,100%{opacity:0}}.cnt164{animation:cnt164 14.640s steps(1) 0s infinite;}
+@keyframes cnt165{0%,61.2012%{opacity:0}61.2022%{opacity:1}61.4744%{opacity:1}61.4754%,100%{opacity:0}}.cnt165{animation:cnt165 14.640s steps(1) 0s infinite;}
+@keyframes cnt166{0%,61.4744%{opacity:0}61.4754%{opacity:1}61.7476%{opacity:1}61.7486%,100%{opacity:0}}.cnt166{animation:cnt166 14.640s steps(1) 0s infinite;}
+@keyframes cnt167{0%,61.7476%{opacity:0}61.7486%{opacity:1}62.0209%{opacity:1}62.0219%,100%{opacity:0}}.cnt167{animation:cnt167 14.640s steps(1) 0s infinite;}
+@keyframes cnt168{0%,62.0209%{opacity:0}62.0219%{opacity:1}62.2941%{opacity:1}62.2951%,100%{opacity:0}}.cnt168{animation:cnt168 14.640s steps(1) 0s infinite;}
+@keyframes cnt169{0%,62.2941%{opacity:0}62.2951%{opacity:1}62.5673%{opacity:1}62.5683%,100%{opacity:0}}.cnt169{animation:cnt169 14.640s steps(1) 0s infinite;}
+@keyframes cnt170{0%,62.5673%{opacity:0}62.5683%{opacity:1}62.8405%{opacity:1}62.8415%,100%{opacity:0}}.cnt170{animation:cnt170 14.640s steps(1) 0s infinite;}
+@keyframes cnt171{0%,62.8405%{opacity:0}62.8415%{opacity:1}63.1138%{opacity:1}63.1148%,100%{opacity:0}}.cnt171{animation:cnt171 14.640s steps(1) 0s infinite;}
+@keyframes cnt172{0%,63.1138%{opacity:0}63.1148%{opacity:1}63.3870%{opacity:1}63.3880%,100%{opacity:0}}.cnt172{animation:cnt172 14.640s steps(1) 0s infinite;}
+@keyframes cnt173{0%,63.3870%{opacity:0}63.3880%{opacity:1}63.6602%{opacity:1}63.6612%,100%{opacity:0}}.cnt173{animation:cnt173 14.640s steps(1) 0s infinite;}
+@keyframes cnt174{0%,63.6602%{opacity:0}63.6612%{opacity:1}63.9334%{opacity:1}63.9344%,100%{opacity:0}}.cnt174{animation:cnt174 14.640s steps(1) 0s infinite;}
+@keyframes cnt175{0%,63.9334%{opacity:0}63.9344%{opacity:1}64.2067%{opacity:1}64.2077%,100%{opacity:0}}.cnt175{animation:cnt175 14.640s steps(1) 0s infinite;}
+@keyframes cnt176{0%,64.2067%{opacity:0}64.2077%{opacity:1}64.4799%{opacity:1}64.4809%,100%{opacity:0}}.cnt176{animation:cnt176 14.640s steps(1) 0s infinite;}
+@keyframes cnt177{0%,64.4799%{opacity:0}64.4809%{opacity:1}64.7531%{opacity:1}64.7541%,100%{opacity:0}}.cnt177{animation:cnt177 14.640s steps(1) 0s infinite;}
+@keyframes cnt178{0%,64.7531%{opacity:0}64.7541%{opacity:1}65.5728%{opacity:1}65.5738%,100%{opacity:0}}.cnt178{animation:cnt178 14.640s steps(1) 0s infinite;}
+@keyframes cnt179{0%,65.5728%{opacity:0}65.5738%{opacity:1}65.8460%{opacity:1}65.8470%,100%{opacity:0}}.cnt179{animation:cnt179 14.640s steps(1) 0s infinite;}
+@keyframes cnt180{0%,65.8460%{opacity:0}65.8470%{opacity:1}66.1192%{opacity:1}66.1202%,100%{opacity:0}}.cnt180{animation:cnt180 14.640s steps(1) 0s infinite;}
+@keyframes cnt181{0%,66.1192%{opacity:0}66.1202%{opacity:1}66.3924%{opacity:1}66.3934%,100%{opacity:0}}.cnt181{animation:cnt181 14.640s steps(1) 0s infinite;}
+@keyframes cnt182{0%,66.3924%{opacity:0}66.3934%{opacity:1}66.6657%{opacity:1}66.6667%,100%{opacity:0}}.cnt182{animation:cnt182 14.640s steps(1) 0s infinite;}
+@keyframes cnt183{0%,66.6657%{opacity:0}66.6667%{opacity:1}67.2121%{opacity:1}67.2131%,100%{opacity:0}}.cnt183{animation:cnt183 14.640s steps(1) 0s infinite;}
+@keyframes cnt184{0%,67.2121%{opacity:0}67.2131%{opacity:1}67.4853%{opacity:1}67.4863%,100%{opacity:0}}.cnt184{animation:cnt184 14.640s steps(1) 0s infinite;}
+@keyframes cnt185{0%,67.4853%{opacity:0}67.4863%{opacity:1}67.7586%{opacity:1}67.7596%,100%{opacity:0}}.cnt185{animation:cnt185 14.640s steps(1) 0s infinite;}
+@keyframes cnt186{0%,67.7586%{opacity:0}67.7596%{opacity:1}68.0318%{opacity:1}68.0328%,100%{opacity:0}}.cnt186{animation:cnt186 14.640s steps(1) 0s infinite;}
+@keyframes cnt187{0%,68.0318%{opacity:0}68.0328%{opacity:1}68.3050%{opacity:1}68.3060%,100%{opacity:0}}.cnt187{animation:cnt187 14.640s steps(1) 0s infinite;}
+@keyframes cnt188{0%,68.3050%{opacity:0}68.3060%{opacity:1}68.5782%{opacity:1}68.5792%,100%{opacity:0}}.cnt188{animation:cnt188 14.640s steps(1) 0s infinite;}
+@keyframes cnt189{0%,68.5782%{opacity:0}68.5792%{opacity:1}68.8515%{opacity:1}68.8525%,100%{opacity:0}}.cnt189{animation:cnt189 14.640s steps(1) 0s infinite;}
+@keyframes cnt190{0%,68.8515%{opacity:0}68.8525%{opacity:1}69.1247%{opacity:1}69.1257%,100%{opacity:0}}.cnt190{animation:cnt190 14.640s steps(1) 0s infinite;}
+@keyframes cnt191{0%,69.1247%{opacity:0}69.1257%{opacity:1}69.3979%{opacity:1}69.3989%,100%{opacity:0}}.cnt191{animation:cnt191 14.640s steps(1) 0s infinite;}
+@keyframes cnt192{0%,69.3979%{opacity:0}69.3989%{opacity:1}69.6711%{opacity:1}69.6721%,100%{opacity:0}}.cnt192{animation:cnt192 14.640s steps(1) 0s infinite;}
+@keyframes cnt193{0%,69.6711%{opacity:0}69.6721%{opacity:1}69.9444%{opacity:1}69.9454%,100%{opacity:0}}.cnt193{animation:cnt193 14.640s steps(1) 0s infinite;}
+@keyframes cnt194{0%,69.9444%{opacity:0}69.9454%{opacity:1}70.4908%{opacity:1}70.4918%,100%{opacity:0}}.cnt194{animation:cnt194 14.640s steps(1) 0s infinite;}
+@keyframes cnt195{0%,70.4908%{opacity:0}70.4918%{opacity:1}71.0373%{opacity:1}71.0383%,100%{opacity:0}}.cnt195{animation:cnt195 14.640s steps(1) 0s infinite;}
+@keyframes cnt196{0%,71.0373%{opacity:0}71.0383%{opacity:1}71.3105%{opacity:1}71.3115%,100%{opacity:0}}.cnt196{animation:cnt196 14.640s steps(1) 0s infinite;}
+@keyframes cnt197{0%,71.3105%{opacity:0}71.3115%{opacity:1}71.8569%{opacity:1}71.8579%,100%{opacity:0}}.cnt197{animation:cnt197 14.640s steps(1) 0s infinite;}
+@keyframes cnt198{0%,71.8569%{opacity:0}71.8579%{opacity:1}72.4034%{opacity:1}72.4044%,100%{opacity:0}}.cnt198{animation:cnt198 14.640s steps(1) 0s infinite;}
+@keyframes cnt199{0%,72.4034%{opacity:0}72.4044%{opacity:1}72.6766%{opacity:1}72.6776%,100%{opacity:0}}.cnt199{animation:cnt199 14.640s steps(1) 0s infinite;}
+@keyframes cnt200{0%,72.6766%{opacity:0}72.6776%{opacity:1}72.9498%{opacity:1}72.9508%,100%{opacity:0}}.cnt200{animation:cnt200 14.640s steps(1) 0s infinite;}
+@keyframes cnt201{0%,72.9498%{opacity:0}72.9508%{opacity:1}73.2230%{opacity:1}73.2240%,100%{opacity:0}}.cnt201{animation:cnt201 14.640s steps(1) 0s infinite;}
+@keyframes cnt202{0%,73.2230%{opacity:0}73.2240%{opacity:1}73.4963%{opacity:1}73.4973%,100%{opacity:0}}.cnt202{animation:cnt202 14.640s steps(1) 0s infinite;}
+@keyframes cnt203{0%,73.4963%{opacity:0}73.4973%{opacity:1}75.1356%{opacity:1}75.1366%,100%{opacity:0}}.cnt203{animation:cnt203 14.640s steps(1) 0s infinite;}
+@keyframes cnt204{0%,75.1356%{opacity:0}75.1366%{opacity:1}75.4088%{opacity:1}75.4098%,100%{opacity:0}}.cnt204{animation:cnt204 14.640s steps(1) 0s infinite;}
+@keyframes cnt205{0%,75.4088%{opacity:0}75.4098%{opacity:1}77.3214%{opacity:1}77.3224%,100%{opacity:0}}.cnt205{animation:cnt205 14.640s steps(1) 0s infinite;}
+@keyframes cnt206{0%,77.3214%{opacity:0}77.3224%{opacity:1}77.5946%{opacity:1}77.5956%,100%{opacity:0}}.cnt206{animation:cnt206 14.640s steps(1) 0s infinite;}
+@keyframes cnt207{0%,77.5946%{opacity:0}77.5956%{opacity:1}77.8679%{opacity:1}77.8689%,100%{opacity:0}}.cnt207{animation:cnt207 14.640s steps(1) 0s infinite;}
+@keyframes cnt208{0%,77.8679%{opacity:0}77.8689%{opacity:1}78.4143%{opacity:1}78.4153%,100%{opacity:0}}.cnt208{animation:cnt208 14.640s steps(1) 0s infinite;}
+@keyframes cnt209{0%,78.4143%{opacity:0}78.4153%{opacity:1}78.6875%{opacity:1}78.6885%,100%{opacity:0}}.cnt209{animation:cnt209 14.640s steps(1) 0s infinite;}
+@keyframes cnt210{0%,78.6875%{opacity:0}78.6885%{opacity:1}78.9607%{opacity:1}78.9617%,100%{opacity:0}}.cnt210{animation:cnt210 14.640s steps(1) 0s infinite;}
+@keyframes cnt211{0%,78.9607%{opacity:0}78.9617%{opacity:1}79.2340%{opacity:1}79.2350%,100%{opacity:0}}.cnt211{animation:cnt211 14.640s steps(1) 0s infinite;}
+@keyframes cnt212{0%,79.2340%{opacity:0}79.2350%{opacity:1}79.5072%{opacity:1}79.5082%,100%{opacity:0}}.cnt212{animation:cnt212 14.640s steps(1) 0s infinite;}
+@keyframes cnt213{0%,79.5072%{opacity:0}79.5082%{opacity:1}79.7804%{opacity:1}79.7814%,100%{opacity:0}}.cnt213{animation:cnt213 14.640s steps(1) 0s infinite;}
+@keyframes cnt214{0%,79.7804%{opacity:0}79.7814%{opacity:1}80.6001%{opacity:1}80.6011%,100%{opacity:0}}.cnt214{animation:cnt214 14.640s steps(1) 0s infinite;}
+@keyframes cnt215{0%,80.6001%{opacity:0}80.6011%{opacity:1}80.8733%{opacity:1}80.8743%,100%{opacity:0}}.cnt215{animation:cnt215 14.640s steps(1) 0s infinite;}
+@keyframes cnt216{0%,80.8733%{opacity:0}80.8743%{opacity:1}81.1465%{opacity:1}81.1475%,100%{opacity:0}}.cnt216{animation:cnt216 14.640s steps(1) 0s infinite;}
+@keyframes cnt217{0%,81.1465%{opacity:0}81.1475%{opacity:1}83.0591%{opacity:1}83.0601%,100%{opacity:0}}.cnt217{animation:cnt217 14.640s steps(1) 0s infinite;}
+@keyframes cnt218{0%,83.0591%{opacity:0}83.0601%{opacity:1}83.3323%{opacity:1}83.3333%,100%{opacity:0}}.cnt218{animation:cnt218 14.640s steps(1) 0s infinite;}
+@keyframes cnt219{0%,83.3323%{opacity:0}83.3333%{opacity:1}83.8788%{opacity:1}83.8798%,100%{opacity:0}}.cnt219{animation:cnt219 14.640s steps(1) 0s infinite;}
+@keyframes cnt220{0%,83.8788%{opacity:0}83.8798%{opacity:1}84.1520%{opacity:1}84.1530%,100%{opacity:0}}.cnt220{animation:cnt220 14.640s steps(1) 0s infinite;}
+@keyframes cnt221{0%,84.1520%{opacity:0}84.1530%{opacity:1}84.4252%{opacity:1}84.4262%,100%{opacity:0}}.cnt221{animation:cnt221 14.640s steps(1) 0s infinite;}
+@keyframes cnt222{0%,84.4252%{opacity:0}84.4262%{opacity:1}84.6985%{opacity:1}84.6995%,100%{opacity:0}}.cnt222{animation:cnt222 14.640s steps(1) 0s infinite;}
+@keyframes cnt223{0%,84.6985%{opacity:0}84.6995%{opacity:1}85.2449%{opacity:1}85.2459%,100%{opacity:0}}.cnt223{animation:cnt223 14.640s steps(1) 0s infinite;}
+@keyframes cnt224{0%,85.2449%{opacity:0}85.2459%{opacity:1}85.5181%{opacity:1}85.5191%,100%{opacity:0}}.cnt224{animation:cnt224 14.640s steps(1) 0s infinite;}
+@keyframes cnt225{0%,85.5181%{opacity:0}85.5191%{opacity:1}85.7913%{opacity:1}85.7923%,100%{opacity:0}}.cnt225{animation:cnt225 14.640s steps(1) 0s infinite;}
+@keyframes cnt226{0%,85.7913%{opacity:0}85.7923%{opacity:1}86.0646%{opacity:1}86.0656%,100%{opacity:0}}.cnt226{animation:cnt226 14.640s steps(1) 0s infinite;}
+@keyframes cnt227{0%,86.0646%{opacity:0}86.0656%{opacity:1}86.3378%{opacity:1}86.3388%,100%{opacity:0}}.cnt227{animation:cnt227 14.640s steps(1) 0s infinite;}
+@keyframes cnt228{0%,86.3378%{opacity:0}86.3388%{opacity:1}86.6110%{opacity:1}86.6120%,100%{opacity:0}}.cnt228{animation:cnt228 14.640s steps(1) 0s infinite;}
+@keyframes cnt229{0%,86.6110%{opacity:0}86.6120%{opacity:1}86.8842%{opacity:1}86.8852%,100%{opacity:0}}.cnt229{animation:cnt229 14.640s steps(1) 0s infinite;}
+@keyframes cnt230{0%,86.8842%{opacity:0}86.8852%{opacity:1}87.1575%{opacity:1}87.1585%,100%{opacity:0}}.cnt230{animation:cnt230 14.640s steps(1) 0s infinite;}
+@keyframes cnt231{0%,87.1575%{opacity:0}87.1585%{opacity:1}87.4307%{opacity:1}87.4317%,100%{opacity:0}}.cnt231{animation:cnt231 14.640s steps(1) 0s infinite;}
+@keyframes cnt232{0%,87.4307%{opacity:0}87.4317%{opacity:1}87.7039%{opacity:1}87.7049%,100%{opacity:0}}.cnt232{animation:cnt232 14.640s steps(1) 0s infinite;}
+@keyframes cnt233{0%,87.7039%{opacity:0}87.7049%{opacity:1}87.9771%{opacity:1}87.9781%,100%{opacity:0}}.cnt233{animation:cnt233 14.640s steps(1) 0s infinite;}
+@keyframes cnt234{0%,87.9771%{opacity:0}87.9781%{opacity:1}88.2504%{opacity:1}88.2514%,100%{opacity:0}}.cnt234{animation:cnt234 14.640s steps(1) 0s infinite;}
+@keyframes cnt235{0%,88.2504%{opacity:0}88.2514%{opacity:1}88.5236%{opacity:1}88.5246%,100%{opacity:0}}.cnt235{animation:cnt235 14.640s steps(1) 0s infinite;}
+@keyframes cnt236{0%,88.5236%{opacity:0}88.5246%{opacity:1}88.7968%{opacity:1}88.7978%,100%{opacity:0}}.cnt236{animation:cnt236 14.640s steps(1) 0s infinite;}
+@keyframes cnt237{0%,88.7968%{opacity:0}88.7978%{opacity:1}89.0700%{opacity:1}89.0710%,100%{opacity:0}}.cnt237{animation:cnt237 14.640s steps(1) 0s infinite;}
+@keyframes cnt238{0%,89.0700%{opacity:0}89.0710%{opacity:1}89.3433%{opacity:1}89.3443%,100%{opacity:0}}.cnt238{animation:cnt238 14.640s steps(1) 0s infinite;}
+@keyframes cnt239{0%,89.3433%{opacity:0}89.3443%{opacity:1}89.6165%{opacity:1}89.6175%,100%{opacity:0}}.cnt239{animation:cnt239 14.640s steps(1) 0s infinite;}
+@keyframes cnt240{0%,89.6165%{opacity:0}89.6175%{opacity:1}89.8897%{opacity:1}89.8907%,100%{opacity:0}}.cnt240{animation:cnt240 14.640s steps(1) 0s infinite;}
+@keyframes cnt241{0%,89.8897%{opacity:0}89.8907%{opacity:1}90.1629%{opacity:1}90.1639%,100%{opacity:0}}.cnt241{animation:cnt241 14.640s steps(1) 0s infinite;}
+@keyframes cnt242{0%,90.1629%{opacity:0}90.1639%{opacity:1}90.4362%{opacity:1}90.4372%,100%{opacity:0}}.cnt242{animation:cnt242 14.640s steps(1) 0s infinite;}
+@keyframes cnt243{0%,90.4362%{opacity:0}90.4372%{opacity:1}90.7094%{opacity:1}90.7104%,100%{opacity:0}}.cnt243{animation:cnt243 14.640s steps(1) 0s infinite;}
+@keyframes cnt244{0%,90.7094%{opacity:0}90.7104%{opacity:1}91.5291%{opacity:1}91.5301%,100%{opacity:0}}.cnt244{animation:cnt244 14.640s steps(1) 0s infinite;}
+@keyframes cnt245{0%,91.5291%{opacity:0}91.5301%{opacity:1}92.0755%{opacity:1}92.0765%,100%{opacity:0}}.cnt245{animation:cnt245 14.640s steps(1) 0s infinite;}
+@keyframes cnt246{0%,92.0755%{opacity:0}92.0765%{opacity:1}92.3487%{opacity:1}92.3497%,100%{opacity:0}}.cnt246{animation:cnt246 14.640s steps(1) 0s infinite;}
+@keyframes cnt247{0%,92.3487%{opacity:0}92.3497%{opacity:1}92.6220%{opacity:1}92.6230%,100%{opacity:0}}.cnt247{animation:cnt247 14.640s steps(1) 0s infinite;}
+@keyframes cnt248{0%,92.6220%{opacity:0}92.6230%{opacity:1}92.8952%{opacity:1}92.8962%,100%{opacity:0}}.cnt248{animation:cnt248 14.640s steps(1) 0s infinite;}
+@keyframes cnt249{0%,92.8952%{opacity:0}92.8962%{opacity:1}93.1684%{opacity:1}93.1694%,100%{opacity:0}}.cnt249{animation:cnt249 14.640s steps(1) 0s infinite;}
+@keyframes cnt250{0%,93.1684%{opacity:0}93.1694%{opacity:1}93.4416%{opacity:1}93.4426%,100%{opacity:0}}.cnt250{animation:cnt250 14.640s steps(1) 0s infinite;}
+@keyframes cnt251{0%,93.4416%{opacity:0}93.4426%{opacity:1}93.7148%{opacity:1}93.7158%,100%{opacity:0}}.cnt251{animation:cnt251 14.640s steps(1) 0s infinite;}
+@keyframes cnt252{0%,93.7148%{opacity:0}93.7158%{opacity:1}93.9881%{opacity:1}93.9891%,100%{opacity:0}}.cnt252{animation:cnt252 14.640s steps(1) 0s infinite;}
+@keyframes cnt253{0%,93.9881%{opacity:0}93.9891%{opacity:1}94.2613%{opacity:1}94.2623%,100%{opacity:0}}.cnt253{animation:cnt253 14.640s steps(1) 0s infinite;}
+@keyframes cnt254{0%,94.2613%{opacity:0}94.2623%{opacity:1}94.5345%{opacity:1}94.5355%,100%{opacity:0}}.cnt254{animation:cnt254 14.640s steps(1) 0s infinite;}
+@keyframes cnt255{0%,94.5345%{opacity:0}94.5355%{opacity:1}95.3542%{opacity:1}95.3552%,100%{opacity:0}}.cnt255{animation:cnt255 14.640s steps(1) 0s infinite;}
+@keyframes cnt256{0%,95.3542%{opacity:0}95.3552%{opacity:1}95.6274%{opacity:1}95.6284%,100%{opacity:0}}.cnt256{animation:cnt256 14.640s steps(1) 0s infinite;}
+@keyframes cnt257{0%,95.6274%{opacity:0}95.6284%{opacity:1}95.9006%{opacity:1}95.9016%,100%{opacity:0}}.cnt257{animation:cnt257 14.640s steps(1) 0s infinite;}
+@keyframes cnt258{0%,95.9006%{opacity:0}95.9016%{opacity:1}96.1739%{opacity:1}96.1749%,100%{opacity:0}}.cnt258{animation:cnt258 14.640s steps(1) 0s infinite;}
+@keyframes cnt259{0%,96.1739%{opacity:0}96.1749%{opacity:1}96.4471%{opacity:1}96.4481%,100%{opacity:0}}.cnt259{animation:cnt259 14.640s steps(1) 0s infinite;}
+@keyframes cnt260{0%,96.4471%{opacity:0}96.4481%{opacity:1}96.7203%{opacity:1}96.7213%,100%{opacity:0}}.cnt260{animation:cnt260 14.640s steps(1) 0s infinite;}
+@keyframes cnt261{0%,96.7203%{opacity:0}96.7213%{opacity:1}96.9935%{opacity:1}96.9945%,100%{opacity:0}}.cnt261{animation:cnt261 14.640s steps(1) 0s infinite;}
+@keyframes cnt262{0%,96.9935%{opacity:0}96.9945%{opacity:1}97.2668%{opacity:1}97.2678%,100%{opacity:0}}.cnt262{animation:cnt262 14.640s steps(1) 0s infinite;}
+@keyframes cnt263{0%,97.2668%{opacity:0}97.2678%{opacity:1}97.5400%{opacity:1}97.5410%,100%{opacity:0}}.cnt263{animation:cnt263 14.640s steps(1) 0s infinite;}
+@keyframes cnt264{0%,97.5400%{opacity:0}97.5410%{opacity:1}97.8132%{opacity:1}97.8142%,100%{opacity:0}}.cnt264{animation:cnt264 14.640s steps(1) 0s infinite;}
+@keyframes cnt265{0%,97.8132%{opacity:0}97.8142%{opacity:1}98.0864%{opacity:1}98.0874%,100%{opacity:0}}.cnt265{animation:cnt265 14.640s steps(1) 0s infinite;}
+@keyframes cnt266{0%,98.0864%{opacity:0}98.0874%{opacity:1}98.3597%{opacity:1}98.3607%,100%{opacity:0}}.cnt266{animation:cnt266 14.640s steps(1) 0s infinite;}
+@keyframes cnt267{0%,98.3597%{opacity:0}98.3607%{opacity:1}98.6329%{opacity:1}98.6339%,100%{opacity:0}}.cnt267{animation:cnt267 14.640s steps(1) 0s infinite;}
+@keyframes cnt268{0%,98.6329%{opacity:0}98.6339%{opacity:1}98.9061%{opacity:1}98.9071%,100%{opacity:0}}.cnt268{animation:cnt268 14.640s steps(1) 0s infinite;}
+@keyframes cnt269{0%,98.9061%{opacity:0}98.9071%{opacity:1}99.1793%{opacity:1}99.1803%,100%{opacity:0}}.cnt269{animation:cnt269 14.640s steps(1) 0s infinite;}
+@keyframes cnt270{0%,99.1793%{opacity:0}99.1803%{opacity:1}99.4526%{opacity:1}99.4536%,100%{opacity:0}}.cnt270{animation:cnt270 14.640s steps(1) 0s infinite;}
+@keyframes cnt271{0%,99.4526%{opacity:0}99.4536%{opacity:1}99.7258%{opacity:1}99.7268%,100%{opacity:0}}.cnt271{animation:cnt271 14.640s steps(1) 0s infinite;}
+@keyframes cnt272{0%,99.7258%{opacity:0}99.7268%{opacity:1}99.9990%{opacity:1}100.0000%,100%{opacity:0}}.cnt272{animation:cnt272 14.640s steps(1) 0s infinite;}
 </style>
 
 <rect width="720" height="170" fill="#2F1B12" rx="10"/>
@@ -369,198 +370,199 @@
 <text class="cnt77" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 436</text>
 <text class="cnt78" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 437</text>
 <text class="cnt79" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 438</text>
-<text class="cnt80" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 454</text>
-<text class="cnt81" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 455</text>
-<text class="cnt82" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 456</text>
-<text class="cnt83" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 457</text>
-<text class="cnt84" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 458</text>
-<text class="cnt85" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 459</text>
-<text class="cnt86" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 460</text>
-<text class="cnt87" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 461</text>
-<text class="cnt88" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 462</text>
-<text class="cnt89" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 463</text>
-<text class="cnt90" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 473</text>
-<text class="cnt91" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 474</text>
+<text class="cnt80" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 440</text>
+<text class="cnt81" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 456</text>
+<text class="cnt82" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 457</text>
+<text class="cnt83" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 458</text>
+<text class="cnt84" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 459</text>
+<text class="cnt85" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 460</text>
+<text class="cnt86" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 461</text>
+<text class="cnt87" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 462</text>
+<text class="cnt88" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 463</text>
+<text class="cnt89" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 464</text>
+<text class="cnt90" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 465</text>
+<text class="cnt91" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 475</text>
 <text class="cnt92" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 476</text>
-<text class="cnt93" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 477</text>
-<text class="cnt94" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 478</text>
-<text class="cnt95" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 479</text>
-<text class="cnt96" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 480</text>
-<text class="cnt97" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 481</text>
-<text class="cnt98" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 482</text>
-<text class="cnt99" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 483</text>
-<text class="cnt100" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 484</text>
-<text class="cnt101" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 485</text>
-<text class="cnt102" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 486</text>
-<text class="cnt103" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 487</text>
-<text class="cnt104" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 488</text>
-<text class="cnt105" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 489</text>
-<text class="cnt106" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 490</text>
-<text class="cnt107" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 491</text>
-<text class="cnt108" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 492</text>
-<text class="cnt109" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 493</text>
-<text class="cnt110" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 494</text>
-<text class="cnt111" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 516</text>
-<text class="cnt112" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 546</text>
-<text class="cnt113" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 565</text>
+<text class="cnt93" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 478</text>
+<text class="cnt94" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 479</text>
+<text class="cnt95" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 480</text>
+<text class="cnt96" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 481</text>
+<text class="cnt97" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 482</text>
+<text class="cnt98" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 483</text>
+<text class="cnt99" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 484</text>
+<text class="cnt100" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 485</text>
+<text class="cnt101" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 486</text>
+<text class="cnt102" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 487</text>
+<text class="cnt103" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 488</text>
+<text class="cnt104" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 489</text>
+<text class="cnt105" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 490</text>
+<text class="cnt106" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 491</text>
+<text class="cnt107" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 492</text>
+<text class="cnt108" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 493</text>
+<text class="cnt109" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 494</text>
+<text class="cnt110" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 495</text>
+<text class="cnt111" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 496</text>
+<text class="cnt112" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 518</text>
+<text class="cnt113" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 548</text>
 <text class="cnt114" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 567</text>
-<text class="cnt115" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 568</text>
+<text class="cnt115" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 569</text>
 <text class="cnt116" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 570</text>
-<text class="cnt117" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 579</text>
-<text class="cnt118" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 582</text>
-<text class="cnt119" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 583</text>
+<text class="cnt117" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 572</text>
+<text class="cnt118" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 581</text>
+<text class="cnt119" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 584</text>
 <text class="cnt120" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 585</text>
-<text class="cnt121" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 590</text>
-<text class="cnt122" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 591</text>
-<text class="cnt123" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 592</text>
-<text class="cnt124" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 600</text>
-<text class="cnt125" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 601</text>
+<text class="cnt121" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 587</text>
+<text class="cnt122" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 592</text>
+<text class="cnt123" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 593</text>
+<text class="cnt124" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 594</text>
+<text class="cnt125" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 602</text>
 <text class="cnt126" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 603</text>
-<text class="cnt127" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 607</text>
+<text class="cnt127" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 605</text>
 <text class="cnt128" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 609</text>
 <text class="cnt129" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 611</text>
-<text class="cnt130" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 615</text>
-<text class="cnt131" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 618</text>
-<text class="cnt132" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 619</text>
-<text class="cnt133" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 620</text>
+<text class="cnt130" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 613</text>
+<text class="cnt131" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 617</text>
+<text class="cnt132" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 620</text>
+<text class="cnt133" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 621</text>
 <text class="cnt134" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 622</text>
-<text class="cnt135" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 630</text>
+<text class="cnt135" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 624</text>
 <text class="cnt136" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 632</text>
-<text class="cnt137" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 642</text>
+<text class="cnt137" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 634</text>
 <text class="cnt138" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 644</text>
-<text class="cnt139" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 650</text>
-<text class="cnt140" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 657</text>
-<text class="cnt141" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 664</text>
-<text class="cnt142" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 669</text>
-<text class="cnt143" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 673</text>
-<text class="cnt144" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 676</text>
-<text class="cnt145" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 681</text>
-<text class="cnt146" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 695</text>
-<text class="cnt147" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 703</text>
-<text class="cnt148" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 704</text>
-<text class="cnt149" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 753</text>
-<text class="cnt150" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 760</text>
-<text class="cnt151" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 761</text>
-<text class="cnt152" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 762</text>
-<text class="cnt153" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 763</text>
-<text class="cnt154" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 764</text>
-<text class="cnt155" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 765</text>
-<text class="cnt156" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 766</text>
-<text class="cnt157" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 767</text>
-<text class="cnt158" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 768</text>
-<text class="cnt159" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 769</text>
-<text class="cnt160" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 770</text>
-<text class="cnt161" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 771</text>
-<text class="cnt162" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 772</text>
-<text class="cnt163" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 773</text>
-<text class="cnt164" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 774</text>
-<text class="cnt165" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 775</text>
-<text class="cnt166" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 776</text>
-<text class="cnt167" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 777</text>
-<text class="cnt168" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 778</text>
-<text class="cnt169" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 779</text>
+<text class="cnt139" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 646</text>
+<text class="cnt140" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 652</text>
+<text class="cnt141" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 659</text>
+<text class="cnt142" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 666</text>
+<text class="cnt143" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 671</text>
+<text class="cnt144" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 675</text>
+<text class="cnt145" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 678</text>
+<text class="cnt146" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 683</text>
+<text class="cnt147" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 697</text>
+<text class="cnt148" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 705</text>
+<text class="cnt149" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 706</text>
+<text class="cnt150" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 755</text>
+<text class="cnt151" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 762</text>
+<text class="cnt152" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 763</text>
+<text class="cnt153" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 764</text>
+<text class="cnt154" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 765</text>
+<text class="cnt155" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 766</text>
+<text class="cnt156" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 767</text>
+<text class="cnt157" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 768</text>
+<text class="cnt158" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 769</text>
+<text class="cnt159" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 770</text>
+<text class="cnt160" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 771</text>
+<text class="cnt161" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 772</text>
+<text class="cnt162" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 773</text>
+<text class="cnt163" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 774</text>
+<text class="cnt164" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 775</text>
+<text class="cnt165" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 776</text>
+<text class="cnt166" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 777</text>
+<text class="cnt167" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 778</text>
+<text class="cnt168" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 779</text>
+<text class="cnt169" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 780</text>
 <text class="cnt170" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 781</text>
-<text class="cnt171" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 782</text>
-<text class="cnt172" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 783</text>
-<text class="cnt173" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 784</text>
-<text class="cnt174" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 785</text>
-<text class="cnt175" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 786</text>
-<text class="cnt176" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 787</text>
-<text class="cnt177" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 813</text>
-<text class="cnt178" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 814</text>
-<text class="cnt179" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 827</text>
-<text class="cnt180" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 828</text>
-<text class="cnt181" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 838</text>
+<text class="cnt171" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 783</text>
+<text class="cnt172" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 784</text>
+<text class="cnt173" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 785</text>
+<text class="cnt174" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 786</text>
+<text class="cnt175" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 787</text>
+<text class="cnt176" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 788</text>
+<text class="cnt177" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 789</text>
+<text class="cnt178" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 815</text>
+<text class="cnt179" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 816</text>
+<text class="cnt180" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 829</text>
+<text class="cnt181" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 830</text>
 <text class="cnt182" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 840</text>
-<text class="cnt183" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 849</text>
+<text class="cnt183" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 842</text>
 <text class="cnt184" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 851</text>
-<text class="cnt185" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 854</text>
-<text class="cnt186" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 855</text>
-<text class="cnt187" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 858</text>
-<text class="cnt188" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 865</text>
-<text class="cnt189" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 877</text>
-<text class="cnt190" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 880</text>
-<text class="cnt191" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 883</text>
+<text class="cnt185" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 853</text>
+<text class="cnt186" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 856</text>
+<text class="cnt187" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 857</text>
+<text class="cnt188" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 860</text>
+<text class="cnt189" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 867</text>
+<text class="cnt190" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 879</text>
+<text class="cnt191" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 882</text>
 <text class="cnt192" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 885</text>
 <text class="cnt193" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 887</text>
-<text class="cnt194" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 891</text>
+<text class="cnt194" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 889</text>
 <text class="cnt195" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 893</text>
-<text class="cnt196" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 904</text>
-<text class="cnt197" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 905</text>
-<text class="cnt198" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 908</text>
-<text class="cnt199" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 911</text>
-<text class="cnt200" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 914</text>
-<text class="cnt201" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 920</text>
-<text class="cnt202" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 924</text>
-<text class="cnt203" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 925</text>
-<text class="cnt204" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 928</text>
-<text class="cnt205" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 929</text>
-<text class="cnt206" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 930</text>
-<text class="cnt207" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 933</text>
-<text class="cnt208" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 944</text>
-<text class="cnt209" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 950</text>
+<text class="cnt196" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 895</text>
+<text class="cnt197" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 906</text>
+<text class="cnt198" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 907</text>
+<text class="cnt199" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 910</text>
+<text class="cnt200" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 913</text>
+<text class="cnt201" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 916</text>
+<text class="cnt202" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 922</text>
+<text class="cnt203" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 926</text>
+<text class="cnt204" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 927</text>
+<text class="cnt205" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 930</text>
+<text class="cnt206" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 931</text>
+<text class="cnt207" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 932</text>
+<text class="cnt208" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 935</text>
+<text class="cnt209" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 946</text>
 <text class="cnt210" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 952</text>
-<text class="cnt211" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 957</text>
-<text class="cnt212" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 960</text>
-<text class="cnt213" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 961</text>
-<text class="cnt214" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 962</text>
+<text class="cnt211" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 954</text>
+<text class="cnt212" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 959</text>
+<text class="cnt213" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 962</text>
+<text class="cnt214" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 963</text>
 <text class="cnt215" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 964</text>
-<text class="cnt216" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 968</text>
-<text class="cnt217" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 974</text>
+<text class="cnt216" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 966</text>
+<text class="cnt217" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 970</text>
 <text class="cnt218" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 976</text>
-<text class="cnt219" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 980</text>
+<text class="cnt219" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 978</text>
 <text class="cnt220" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 982</text>
 <text class="cnt221" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 984</text>
-<text class="cnt222" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 990</text>
+<text class="cnt222" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 986</text>
 <text class="cnt223" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 992</text>
-<text class="cnt224" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 995</text>
-<text class="cnt225" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1000</text>
+<text class="cnt224" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 994</text>
+<text class="cnt225" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 997</text>
 <text class="cnt226" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1002</text>
 <text class="cnt227" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1004</text>
-<text class="cnt228" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1007</text>
-<text class="cnt229" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1016</text>
-<text class="cnt230" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1019</text>
-<text class="cnt231" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1023</text>
-<text class="cnt232" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1036</text>
-<text class="cnt233" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1045</text>
-<text class="cnt234" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1049</text>
-<text class="cnt235" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1055</text>
-<text class="cnt236" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1093</text>
-<text class="cnt237" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1096</text>
-<text class="cnt238" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1100</text>
-<text class="cnt239" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1111</text>
+<text class="cnt228" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1006</text>
+<text class="cnt229" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1009</text>
+<text class="cnt230" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1018</text>
+<text class="cnt231" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1021</text>
+<text class="cnt232" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1025</text>
+<text class="cnt233" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1038</text>
+<text class="cnt234" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1047</text>
+<text class="cnt235" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1051</text>
+<text class="cnt236" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1057</text>
+<text class="cnt237" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1095</text>
+<text class="cnt238" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1098</text>
+<text class="cnt239" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1102</text>
 <text class="cnt240" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1113</text>
-<text class="cnt241" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1122</text>
-<text class="cnt242" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1130</text>
-<text class="cnt243" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1131</text>
-<text class="cnt244" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1134</text>
-<text class="cnt245" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1200</text>
-<text class="cnt246" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1211</text>
-<text class="cnt247" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1212</text>
-<text class="cnt248" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1213</text>
-<text class="cnt249" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1218</text>
-<text class="cnt250" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1223</text>
-<text class="cnt251" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1228</text>
-<text class="cnt252" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1232</text>
-<text class="cnt253" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1233</text>
-<text class="cnt254" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1244</text>
-<text class="cnt255" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1253</text>
-<text class="cnt256" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1256</text>
-<text class="cnt257" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1257</text>
-<text class="cnt258" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1268</text>
-<text class="cnt259" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1279</text>
-<text class="cnt260" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1282</text>
-<text class="cnt261" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1283</text>
-<text class="cnt262" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1284</text>
-<text class="cnt263" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1285</text>
-<text class="cnt264" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1286</text>
-<text class="cnt265" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1287</text>
+<text class="cnt241" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1115</text>
+<text class="cnt242" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1124</text>
+<text class="cnt243" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1132</text>
+<text class="cnt244" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1133</text>
+<text class="cnt245" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1136</text>
+<text class="cnt246" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1202</text>
+<text class="cnt247" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1213</text>
+<text class="cnt248" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1214</text>
+<text class="cnt249" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1215</text>
+<text class="cnt250" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1220</text>
+<text class="cnt251" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1225</text>
+<text class="cnt252" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1230</text>
+<text class="cnt253" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1234</text>
+<text class="cnt254" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1235</text>
+<text class="cnt255" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1246</text>
+<text class="cnt256" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1255</text>
+<text class="cnt257" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1258</text>
+<text class="cnt258" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1259</text>
+<text class="cnt259" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1270</text>
+<text class="cnt260" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1281</text>
+<text class="cnt261" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1284</text>
+<text class="cnt262" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1285</text>
+<text class="cnt263" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1286</text>
+<text class="cnt264" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1287</text>
+<text class="cnt265" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1288</text>
 <text class="cnt266" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1289</text>
-<text class="cnt267" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1290</text>
-<text class="cnt268" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1291</text>
-<text class="cnt269" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1292</text>
-<text class="cnt270" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1293</text>
-<text class="cnt271" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1294</text>
+<text class="cnt267" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1291</text>
+<text class="cnt268" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1292</text>
+<text class="cnt269" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1293</text>
+<text class="cnt270" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1294</text>
+<text class="cnt271" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1295</text>
+<text class="cnt272" x="704" y="22" text-anchor="end" font-size="11px" fill="#E8B86D" opacity="0">COMMITS: 1296</text>
 
 <rect x="692" y="58" width="11" height="11" rx="2" fill="#5C3318"><animate attributeName="fill" values="#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.00273;0.01639;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
 <rect x="679" y="58" width="11" height="11" rx="2" fill="#5C3318"><animate attributeName="fill" values="#5C3318;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.00273;0.00546;0.01913;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
@@ -669,7 +671,7 @@
 <rect x="679" y="71" width="11" height="11" rx="2" fill="#5C3318"><animate attributeName="fill" values="#5C3318;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.28415;0.28689;0.30055;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
 <rect x="692" y="71" width="11" height="11" rx="2" fill="#2F1B12"><animate attributeName="fill" values="#2F1B12;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.28689;0.28962;0.30328;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
 <rect x="692" y="84" width="11" height="11" rx="2" fill="#5C3318"><animate attributeName="fill" values="#5C3318;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.28962;0.29235;0.30601;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
-<rect x="692" y="97" width="11" height="11" rx="2" fill="#2F1B12"><animate attributeName="fill" values="#2F1B12;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.29235;0.29508;0.30874;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
+<rect x="692" y="97" width="11" height="11" rx="2" fill="#5C3318"><animate attributeName="fill" values="#5C3318;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.29235;0.29508;0.30874;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
 <rect x="679" y="97" width="11" height="11" rx="2" fill="#D28A44"><animate attributeName="fill" values="#D28A44;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.29508;0.29781;0.31148;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
 <rect x="679" y="84" width="11" height="11" rx="2" fill="#5C3318"><animate attributeName="fill" values="#5C3318;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.29781;0.30055;0.31421;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
 <rect x="666" y="84" width="11" height="11" rx="2" fill="#2F1B12"><animate attributeName="fill" values="#2F1B12;#F0C080;#E8B86D;#2F1B12;#2F1B12" keyTimes="0.00000;0.30055;0.30328;0.31694;1.00000" calcMode="discrete" dur="14.640s" repeatCount="indefinite"/></rect>
